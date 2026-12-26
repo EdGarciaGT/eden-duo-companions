@@ -1,0 +1,1015 @@
+[nxlaunch] build peanuts-native-0.2.3 · signer 91e91c79fa67c0e0
+[nxlaunch] env NX_BUILD_TAG=peanuts-native-0.2.3 · signer 91e91c79fa67c0e0
+[nxlaunch] env DM_ROMFS=/storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup:update/458752/romfs
+[nxlaunch] env DM_SAVE=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/saves/01008DB008C2C000
+[nxlaunch] env DM_TEMP=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000
+[nxlaunch] env DM_ROOT=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/root
+[nxlaunch] env DM_AOC_DIR=/data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000
+[nxlaunch] env HOME=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files
+[nxlaunch] env TMPDIR=/data/user/0/dev.nxnative.android.peanuts/cache
+[nxlaunch] env DM_BUILD_COMMIT=cd676cc6d68d
+[nxlaunch] env DM_CTL=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/ctl.txt
+[nxlaunch] env NX_EXIT_RECORD=/data/user/0/dev.nxnative.android.peanuts/files/last-exit.txt
+[nxlaunch] env DM_PROFILE_PATH=/data/user/0/dev.nxnative.android.peanuts/files/peanuts/profiles/01008DB008C2C000.mod.profile.bin
+[nxlaunch] env DM_PROFILE_SEED=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000/kit/seed.bin
+[nxlaunch] env DM_PROFILE_PAIRS=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000/kit/pairs.bin
+[nxlaunch] env DM_PROFILE_PROGRAMS=
+[nxlaunch] env DM_PROFILE_MANIFEST=/storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000/kit/manifest.bin
+[nxlaunch] env DM_FONT_DIR=/data/user/0/dev.nxnative.android.peanuts/files/fonts
+[nxlaunch] env DM_MII_DB=/data/user/0/dev.nxnative.android.peanuts/files/mii/database.bin
+[nxlaunch] env DM_USER_IMAGES=/data/user/0/dev.nxnative.android.peanuts/files/users/images
+[nxlaunch] env DM_SHARED_FONT=/data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/standard.ttf
+[nxlaunch] env DM_SHARED_FONT_EXT=/data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/nintendo_ext.ttf
+[nxlaunch] env DM_MII_MODEL=/data/user/0/dev.nxnative.android.peanuts/files/firmware/miimodel
+[nxlaunch] env PN_AMIIBO=1
+[nxlaunch] env PN_SHADERWATCH=1
+[nxlaunch] env DM_LSFG_DLL=/data/user/0/dev.nxnative.android.peanuts/files/lsfg/Lossless.dll
+[nxlaunch] env DM_LSFG=0
+[nxlaunch] env DM_LSFG_MULT=2
+[nxlaunch] env DM_LSFG_TARGET=90
+[nxlaunch] env DM_LSFG_FLOW=25
+[nxlaunch] env DM_VK_NDSR=1
+[nxlaunch] env DM_VK_NDSR_SHARP=0.25
+[nxlaunch] env DM_VK_FSR=0
+[nxlaunch] env DM_VK_FSR_SHARP=0.25
+[nxlaunch] env DM_VK_PRESENT_NEAREST=0
+[nxlaunch] env DM_VK_PRESENT_SGSR=0
+[nxlaunch] env DM_VK_CRT=0
+[nxlaunch] env DM_FPS_LOCK_ROWS=a16802625e7826bf83b6f9708e475b91,ticks_u32,@0x203eeb8,1,1000000000,Game Freak frame time of interval 2
+[nxlaunch] env DM_FPS_TARGET=30
+[nxlaunch] env DM_VK_DRIVER=/data/user/0/dev.nxnative.android.peanuts/files/gpu_drivers/Turnip_Adreno_Driver_T31v2_Mr_Purple_666_
+[nxlaunch] env DM_VK_INSTANCE=1
+[nxlaunch] env DM_VK_PSO_ASYNC=0
+[nxlaunch] env DM_PAD_MAP=BUTTON_A=A,BUTTON_B=B,BUTTON_X=X,BUTTON_Y=Y
+[nxlaunch] env DM_MOTION_SENS=0.5
+[nxlaunch] env DM_ASPECT_PLAN=a16802625e7826bf83b6f9708e475b91,width_movz,m0x5e860c,09f080d2;a16802625e7826bf83b6f9708e475b91,width_movz,m0x635afc,08f080d2;a16802625e7826bf83b6f9708e475b91,width_movz,m0x68f2c0,08f080d2;a16802625e7826bf83b6f9708e475b91,width_movz,m0xc69044,08f080d2
+[nxlaunch] env DM_LANG=es
+[nxlaunch] env DM_USERS=<removed>
+[nxlaunch] env DM_USER=<removed>
+[nxlaunch] env DM_SDCARD=/storage/emulated/0/Peanut Roms/Pokémon Shield/sdcard
+[nxlaunch] env DM_COOP=auto
+[nxlaunch] env DM_COOP_DISCOVERY=0
+[nxlaunch] env DM_UID=<user>
+[nxlaunch] env DM_COOP_MODS=0000000000000000
+[nxlaunch] env DM_COOP_INTERNET=0
+[nxlaunch] env DM_COOP_ROOM=
+[nxlaunch] env PN_BUILD_ID=A16802625E7826BF83B6F9708E475B912A9AB7DF000000000000000000000000
+[dm] [vk] window 0x7d1bc59f90
+[nxlaunch] exit record: /data/user/0/dev.nxnative.android.peanuts/files/last-exit.txt
+[nxlaunch] arg 0: nxhost
+[nxlaunch] arg 1: /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000
+[nxlaunch] hooks: window yes, input yes, lifecycle yes
+[dm] input: the keyboard applet goes to the launcher's input box
+[dm] input: the user selector goes to the launcher's picker
+[dm] input: the controller applet goes to the launcher's join screen
+[nxlaunch] nxhost_main starts on its own thread (8 MiB stack)
+[dm] input: rumble goes to the launcher's vibrator callback
+[dm] build: commit cd676cc6d68d, shader chain 077302b21a05, profile 01008DB008C2C000
+[dm] thread slots: tpidr_el0 + 0x10 → K18 +0 KTLS +8 KTLR +0x10 KGATE +0x18
+[nxlaunch] rumble: the phone's vibrator
+[dm] module arena 0x7b0b423000 +0x478c000: 4 modules back to back in load order
+[nxlaunch] [readiness] 01008DB008C2C000: WARN; PurpleVK-public Adreno (TM) 740 (git-4679de8e41)/unknown, Vulkan 1.4.368; driver PurpleVK public driver (PurpleVK 27.0.0-devel (git-4679de8e41)), driver ID 18, version 0x6863063, custom driver Turnip_Adreno_Driver_T31v2_Mr_Purple_666_; RAM 11.0 GiB, Android SDK 33; missing (degraded): Status on Android
+[nxlaunch] [nxlaunch] game: /storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup (.nup), DM_ROMFS /storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup:update/458752/romfs, pack /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000
+[nxlaunch] [nxlaunch] save: /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/saves/01008DB008C2C000 (existing)
+[nxlaunch] nxnative 0.2.3 (cd676cc6d68d), host libnxhost.so; Pokémon Shield 01008DB008C2C000 version 458752
+[nxlaunch] rust: libpeanuts_pack.so 0.1.0
+[nxlaunch] device AYN AYN Thor, Android 13 (SDK 33), arm64-v8a; game /storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup; pack /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000
+[nxlaunch] [nxlaunch] DLC: 2 links in DM_AOC_DIR /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000 [1.nup, 2.nup]
+[nxlaunch] [nxlaunch] game versions: update 458752 (1.3.2); runs 458752 (1.3.2)
+[nxlaunch] [nxlaunch] pack: made for version 458752 (1.3.2), builds a16802625e7826bf83b6f9708e475b91 subsdk0=93ff8252d975adf07230cb86c83301c5 subsdk1=a36dac0e0a5ed3b41482b6bb85625c73 sdk=fcf93a41b08c5193a1410d262602dc62, made by app 0.2.3 (this app), tools cd676cc6d68d
+[nxlaunch] [nxlaunch] DLC files: 2, 2 given to the game; the pack names add-on 1, 2
+[nxlaunch] [nxlaunch] DLC 01008DB008C2D002 v0 (add-on 2) in Pokémon Shield.nup: given to the game
+[nxlaunch] [nxlaunch] DLC 01008DB008C2D001 v0 (add-on 1) in Pokémon Shield.nup: given to the game
+[nxlaunch] [nxlaunch] readiness check: ran with the game's 26 environment lines (all but the paths), set before the GPU driver's first device
+[nxlaunch] frame generation: off; Lossless.dll from /storage/emulated/0/Download/Lossless.dll
+[nxlaunch] GPU driver: Turnip Adreno Driver T31v2 (@Mr_Purple_666) (27.0.0-T31v2-1.4.368) (/data/user/0/dev.nxnative.android.peanuts/files/gpu_drivers/Turnip_Adreno_Driver_T31v2_Mr_Purple_666_) (picked in the launcher; a DM_VK_DRIVER line in env.txt wins, the host's [vk] driver line says which ran)
+[nxlaunch] [nxlaunch] settings: GPU driver Turnip_Adreno_Driver_T31v2_Mr_Purple_666_ (default), Upscaler bilinear (yours), Frame rate cap 30 (yours), Background pipelines off (yours)
+[nxlaunch] [nxlaunch] game language: DM_LANG=es (the game's NACP languages 0x70dd lack the one asked for)
+[nxlaunch] [adv] none: no Advanced row is set and no DM_ line of env.txt or Extra environment
+[dm] input: device 10's own setup: the default buttons, dead zones -1.00 and -1.00, range 1.00 and 1.00
+[dm] input: DM_PAD_MAP BUTTON_A=A,BUTTON_B=B,BUTTON_X=X,BUTTON_Y=Y: 4 button(s) remapped
+[dm] input: device 10 (Odin Controller) is player 1
+[nxlaunch] padmotion: Odin Controller has no gyroscope through Android (sensors: none)
+[dm] input: phone sensors on: accelerometer for shakes, gyroscope as player 1's six-axis sensor
+[dm] main: gates 44 patch_off 0x2990000 keys 0/1/2/3
+[dm] main: base 0x7b0b423000 size 0x29ec000
+[dm] subsdk0: gates 13 patch_off 0x730000 keys 0/1/2/3
+[dm] subsdk0: base 0x7b0de0f000 size 0x7a8000
+[dm] subsdk1: gates 2 patch_off 0x880000 keys 0/1/2/3
+[dm] subsdk1: base 0x7b0e5b7000 size 0x89c000
+[dm] sdk: gates 108 patch_off 0xce0000 keys 0/1/2/3
+[dm] sdk: base 0x7b0ee53000 size 0xd5c000
+[dm] amiibo: on, Peanuts' stand takes nfc and nfp for this game (PN_AMIIBO)
+[dm] main: undefined weak __rel_dyn_end bound to 0
+[dm] main: undefined weak __rel_dyn_start bound to 0
+[dm] main: undefined weak __rel_plt_end bound to 0
+[dm] main: undefined weak __rel_plt_start bound to 0
+[dm] main: reloc relative=116551 relr=0 abs/glob=3432 jump=826
+[dm] subsdk0: undefined weak __rel_dyn_end bound to 0
+[dm] subsdk0: undefined weak __rel_dyn_start bound to 0
+[dm] subsdk0: undefined weak __rel_plt_end bound to 0
+[dm] subsdk0: undefined weak __rel_plt_start bound to 0
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE9underflowEv bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE8overflowEi bound to an earlier module's definition (main)
+[dm] subsdk0: _ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE7seekoffExNS_8ios_base7seekdirEj bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE9pbackfailEi bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEED0Ev bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__16vectorIN5movie6BufferENS_9allocatorIS2_EEE21__push_back_slow_pathIRKS2_EEvOT_ bound to an earlier module's definition (main)
+[dm] subsdk0: reloc relative=1677 relr=0 abs/glob=13717 jump=3781 (some bound to an earlier module's definition)
+[dm] subsdk0: 11 bound to an earlier module's definition in all
+[dm] subsdk1: undefined weak __rel_dyn_end bound to 0
+[dm] subsdk1: undefined weak __rel_dyn_start bound to 0
+[dm] subsdk1: undefined weak __rel_plt_end bound to 0
+[dm] subsdk1: undefined weak __rel_plt_start bound to 0
+[dm] subsdk1: reloc relative=40608 relr=0 abs/glob=5 jump=81
+[dm] sdk: undefined weak __rel_dyn_end bound to 0
+[dm] sdk: undefined weak __rel_dyn_start bound to 0
+[dm] sdk: undefined weak __rel_plt_end bound to 0
+[dm] sdk: undefined weak __rel_plt_start bound to 0
+[dm] sdk: undefined weak nnosGetDefaultUserExceptionStackForApplication bound to 0
+[dm] sdk: libopus tables (silk_LSFCosTab_FIX_Q12, ...) bind to the sdk's own copy (its software OpusDecoder stands in for the hardware decoder)
+[dm] sdk: _ZN2nn2os5MutexD2Ev bound to an earlier module's definition (main)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: _ZTIN2nn2sf6detail13CmifProxyInfoE bound to an earlier module's definition (subsdk0)
+[dm] sdk: undefined weak nnosGetDefaultUserExceptionStackForApplication bound to 0
+[dm] sdk: reloc relative=9376 relr=0 abs/glob=14579 jump=7712 (some bound to an earlier module's definition)
+[dm] sdk: 1149 bound to an earlier module's definition in all
+[dm] force: 448 entries hit, 822 not referenced by this game
+[dm] cheats: /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/root/cheats: no file for build A16802625E7826BF
+[dm] sdk: NintendoSDK nnSdk-7_3_2-Release (major 7)
+[dm] DM_CTL: reading key presses and screenshot requests from /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/ctl.txt
+[dm] stubs=0
+[dm] [vk] sparse: binding 1, residency buffer 1 image2D 0 image3D 0 aliased 1, standard 2D block shape 1, non-resident strict 1, address space 262144 MiB, sparse binding on queue family 0: yes; buffer / image granularity 64
+[dm] [vk] device extensions of the vendor: QCOM_fragment_density_map_offset QCOM_image_processing QCOM_multiview_per_view_render_areas QCOM_multiview_per_view_viewports QCOM_render_pass_shader_resolve QCOM_rotated_copy_commands
+[dm] [vk] bounded index buffer bindings: KHR_maintenance5
+[dm] [vk] attachment feedback loops (VK_EXT_attachment_feedback_loop_layout + _dynamic_state): on: a draw sampling its own attachment says so (DM_VK_FB_LOOP=0: off)
+[dm] [vk] 64-bit integers in shaders: the device has shaderInt64; address-only ones kept
+[dm] [vk] GPU clock floor (VK_QCOM_queue_perf_hint): not on this device
+[dm] [vk] GPU clock floor through KGSL: the queue's kernel context 22 (2 descriptors on /dev/kgsl-3d0; host DCVS: highest clock only), DM_VK_GPU_FLOOR (DM_VK_GPU_FLOOR_VIA)
+[dm] [vk] driver: PurpleVK public driver (PurpleVK 27.0.0-devel (git-4679de8e41)), driver ID 18, conformance 1.4.6.1, driver version 0x6863063; custom (DM_VK_DRIVER)
+[dm] [vk] graphics pipeline libraries: on (a pipeline the cache lacks is linked from stage libraries, the optimized one is made in the background; DM_VK_GPL=0 off)
+[dm] [vk] mesh draws through compute (vka_memu.c): the device has no mesh shaders (DM_VK_MESH_EMU=0: skipped instead)
+[dm] [vk] mesh shading (NVN2 task and mesh programs): not on this device
+[dm] [vk] subgroups: size 128, stages 0x3f (geometry yes, fragment yes, vertex yes), operations 0x6ff, quad operations in all stages yes, required size stages 0x30
+[dm] [vk] scaled vertex formats: the driver lists 0 of 6 without VERTEX_BUFFER; used as they are (DM_VK_VIN_SCALED_CVT=1: the other way)
+[dm] [auto] DM_VK_PSO_SLOTS=1 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_PRESENT_GATE_WAIT=30 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_ZSHARE_MAX_MB=0 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_FSR3_WAVE=1 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_SUBGROUP_GS=0 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_SHUFFLE_LDS=1 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_QUAD_SHFL=1 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_CS_WARM=1 because driver_id=18 (PurpleVK public driver)
+[dm] [auto] DM_VK_PUSH_DELTA=1 because driver_id=18 (PurpleVK public driver)
+[dm] [vk] texture pool reads: the GPU reports the texture IDs shaders read through the pool (a bitmap in descriptor set 2); their images are made when read and kept while read (DM_VK_POOL_FB=0 off)
+[dm] [vk] guest placed memory: passed guest-buffer map/remap (readback bytes, 0)
+[dm] [vk] timelines: a zero-timeout fence query returned at once (0.0 ms): the GPU signals the timelines
+[dm] [vk] device PurpleVK-public Adreno (TM) 740 (git-4679de8e41)/unknown, Vulkan 1.4.368, driver 0x6863063; placed maps yes (range no, alignment 4096), buffer device address yes, update-after-bind yes, display timing yes; guest memory type 1 (0xf), max allocation 4095 MiB, at most 4294967295 allocations
+[dm] [vk] draw path: push descriptors yes (32), vertex input dynamic state yes, null descriptors yes, 8-bit indices yes, instance divisors yes, logic op yes, dual source yes, geometry yes, tessellation yes; uniform alignment 64 (range 65536), storage alignment 4, subgroups 128 (64-128)
+[dm] [vk] res scale: depth and stencil formats of this device: D16 blit, X8D24 blit, D32F blit, S8 blit, D24S8 blit, D32FS8 blit (a scaled depth target keeps its content across a change of scale only with a blit)
+[dm] [vk] ADPF session: 1 threads, target 16.67 ms
+[dm] [vk] ADPF session: 2 threads, target 16.67 ms
+[dm] [vk] swapchain 1080x1920, 4 images, format 37, FIFO, transform 0x2 (surface 0x2: pre-rotated), refresh 120.00 Hz, display timing
+[dm] [vk] subgroup shaders (built for 64 lanes; the device's 128, 64-128, pinnable in 0x30, pinned in 0x30): vertex one lane, tess control one lane, tess evaluation one lane, geometry one lane, fragment pinned 64, compute pinned 64
+[dm] [vk] subgroup shaders: stages whose subgroup size is wrong for the library or varies unpinned run them as one-invocation subgroups
+[dm] [vk] compute subgroup shuffles: through workgroup memory where the library has the module (DM_VK_SHUFFLE_LDS=0: the instruction)
+[dm] [vk] shader library /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/packs/01008DB008C2C000/shaders/v-cbe3ef255d8a/dmsh_vk.lib: 41516 shaders, 47456 modules, 224.7 MB (chain 077302b21a05, Vulkan chain cbe3ef255d8a, inputs f201a084c9e1; 64-lane subgroups, storage buffers at 64)
+[dm] main: 1 engine frame-limit row of the profile for build a16802625e7826bf83b6f9708e475b91 (fps_lock)
+[nxlaunch] [overlay] throttle red: thermal status 0, headroom NaN, CPU caps (MHz) 1785/2803 0/2016 1843/3187
+[dm] [vk] pipeline cache /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines-Turnip_Adreno_Driver_T31v2_Mr_Purple_666_-fp0.bin: 24322637 bytes read (its stamp lists 27377 shaders, 0 stale)
+[dm] [vk] shader parts: 1305 programs of the profile's real-play manifest (DM_PROFILE_MANIFEST) added to the preparing step
+[dm] [vk] shader parts cache /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines-Turnip_Adreno_Driver_T31v2_Mr_Purple_666_-fp0.bin.parts: 188941909 bytes read; programs: 17636 of the profile (17636 prepared), 2835 set by the game in earlier runs (2835 prepared)
+[dm] [vk] prewarm list /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines.keys: 2582 pipeline keys (2582 of earlier runs on this device, 0 more from the profile's seed list)
+[dm] [vk] Smoother next start: on, /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines.keys.Turnip_Adreno_Driver_T31v2_Mr_Purple_666_.hot: 135 pipelines of the runs before
+[dm] [vk] Smoother next start: 135 of the list's 2582 pipelines are ones the runs before used, and 0 transform feedback capture pipelines: made first, before the game starts
+[dm] [vk] startup prewarm: preparing 135 pipeline keys before guest entry
+[dm] [vk] prewarm: 2582 pipeline keys made ahead on 4 background threads (DM_VK_PREWARM=0 off)
+[dm] [vk] bindless tables: 1048576 textures, 32768 samplers, 65536 images (update after bind); the pool reads' bitmap in a set of its own
+[dm] [vk] background pipeline compiles: 1 at once (was 1): MemAvailable 6877 MiB, memory maps 3895 of 65530 (DM_VK_PSO_SLOTS at most 1, 1 on Turnip by default)
+[dm] [vk] fragment shader 8351857cd6c57cf2: textures at bindings 0x2 (uint) / 0 (int) of its range retyped for the integer texture views bound there (variant 0; their bits read as they are)
+[dm] [vk] instanced runs: variant of 56af7f00aa776d97 (binding 1) made
+[dm] [vk] instanced runs: variant of 431215e1a621c55c (binding 258) made
+[dm] [vk] instanced runs: variant of af0ef3ac1bd35ad3 (binding 1) made
+[dm] [vk] instanced runs: variant of 5d53d90745ea1f7d (binding 258) made
+[dm] [vk] Smoother next start: 135 of the 135 pipelines the runs before used made before the game starts, in 0.04 s; the rest of the list follows in the background
+[dm] [vk] instanced runs: variant of 434fadeaf1a5253a (binding 1) made
+[dm] [vk] instanced runs: variant of 791b8ad870d4b3d8 (binding 260) made
+[dm] [vk] instanced runs: variant of ecacdb407b132b0f (binding 1) made
+[dm] [vk] instanced runs: variant of 43551d49a644f32e (binding 260) made
+[dm] [vk] instanced runs: variant of b6ff050ad03e21ce (binding 1) made
+[dm] [vk] instanced runs: variant of 1a74cb3853275ab1 (binding 259) made
+[dm] [vk] instanced runs: variant of a95147f1706a11fd (binding 260) made
+[dm] [vk] pipeline cache: 24322637 bytes written to /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines-Turnip_Adreno_Driver_T31v2_Mr_Purple_666_-fp0.bin (136 pipelines made this run), prewarm list 0 keys, 169 ms (on the saver thread)
+[dm] [vk] startup prewarm complete: 136 keys processed before guest entry
+[dm] front end: the guest runs on this thread; presents go to the launcher's window (nxhost_set_window)
+[dm] guest threads: notified same-core handoffs (DM_MAIN_HANDOFF_NOTIFY=1)
+[dm] main guest thread QoS 0x21 (priority 44)
+[dm] >>> nnosInitialize
+[dm] guest AS 0x4000000000 +0x100000000  heap 0x4030000000 alias 0x4010000000 stack 0x4020000000
+[dm] >>> nninitInitializeSdkModule
+[dm] init takeover: nndiagStartup (no-op)
+[dm] init takeover: oe::Initialize (no-op)
+[dm] init takeover: aoc::Initialize (no-op)
+[dm] init takeover: fs::InitializeForApplication (no-op)
+[dm] init takeover: pctl::Initialize (no-op)
+[dm] init takeover: diag::InitializeApplicationAbortObserver (no-op)
+[dm] >>> nninitStartup
+[dm] [mem] heap 3.13 GB (heap region 3.25 GB)
+[dm] main: DT_INIT +0x30 (init_array 1967 entries)
+[dm] subsdk0: DT_INIT +0x30 (init_array 44 entries)
+[dm] subsdk1: DT_INIT +0x30 (init_array 4 entries)
+[dm] sdk: DT_INIT +0x30 (init_array 106 entries)
+[dm] >>> nnMain
+[dm] MapMemory 0x402797d000 <- 0x40e1c53000 +0x100000
+[dm] MapMemory 0x402ac0b000 <- 0x40e1d54000 +0x100000
+[dm] MapMemory 0x402123d000 <- 0x408456b000 +0x100000
+[dm] init takeover: oe::Initialize (no-op)
+[dm] oe::SetPerformanceConfiguration mode=0 cfg=0x92220008 (ignored)
+[dm] [vk] instanced runs: variant of 984a6ee420835029 (binding 1) made
+[dm] [vk] instanced runs: variant of 1f9173177f5d5fc8 (binding 259) made
+[dm] [vk] instanced runs: variant of f698d5341c863cc0 (binding 260) made
+[dm] fs NUP /storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup:update/458752/romfs: 51641 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs mount data: → /storage/emulated/0/Peanut Roms/Pokémon Shield/Pokémon Shield.nup:update/458752/romfs (read-only)
+[dm] MapMemory 0x4021f74000 <- 0x40acd0b000 +0x10000
+[dm] MapMemory 0x4024832000 <- 0x40acd1c000 +0x10000
+[dm] [vk] instanced runs: variant of 5962568929fc11e4 (binding 259) made
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/1.nup:aoc/1: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/2.nup:aoc/2: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] aoc: reporting 2 add-on contents {1,2} (/data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000)
+[dm] nv::InitializeGraphics: pool 12.00 MB, recorded (the host's graphics layer allocates its own)
+[dm] [vk] memory pool 0x408827b000+0x13900000: placed when the GPU is first given an address in it
+[dm] [nvn] memory pool 0x40846794d0 size 0x13900000 flags 0xa1: GPU address 0x408827b000 is 0xb000 past a 64 KB boundary (hardware: big-page aligned); 1 such pools so far
+[dm] [nvn] memory pool 0x4084679798 size 0xd800000 flags 0x22: GPU address 0x409bb7c000 is 0xc000 past a 64 KB boundary (hardware: big-page aligned); 2 such pools so far
+[dm] [vk] file-backed pools: off by default, 11.0 GiB of RAM (DM_MEM_FILEBACK=1 or the RAM saver turns them on; DM_MEM_FILEBACK_RAM_GB=9)
+[dm] [nvn] WindowInitialize swap chain 2 textures, interval 1, first 1920x1080 format 0x38
+[dm] [vk] instanced runs: variant of a63059a89ab4fb8e (binding 1) made
+[dm] [vk] instanced runs: variant of 60121bf6361f77f3 (binding 260) made
+[dm] [vk] instanced runs: variant of 766fba38d99ac7c6 (binding 1) made
+[dm] [vk] instanced runs: variant of 30c1d07a8043c571 (binding 260) made
+[dm] [vk] prewarm: 2582 of 2582 pipeline keys in 0.3 s on 4 threads: 2582 made, 0 already there, 0 dropped (shaders no longer in the library, another device's keys); the frame path waited 0 ms for them; threads waited 0.0 s for memory (DM_VK_PREWARM_MEM_MB), 0.0 s for a long compile (VKPG_HEAVY_MS)
+[dm] [vk] placed memory: 216.0 MiB faulted in so far, 14.6 ms
+[dm] [vk] memory pool 0x409bb7c000+0xd800000 placed when the GPU was given 0x40a8dfbfe0+0x20 (a buffer; 138.7 ms)
+[dm] [nvn] shader-code pools: placed only for a command or texture that hands the GPU data in them, not for program addresses (DM_VK_PLACE_SHADER_POOLS=0)
+[dm] [vk] placed memory: 216.0 MiB faulted in so far, 14.6 ms
+[dm] [vk] memory pool 0x40add3d000+0x1000 placed when the GPU was given 0x40add3d000+0x70 (a buffer; 0.3 ms)
+[dm] [vk] placed memory: 216.0 MiB faulted in so far, 14.6 ms
+[dm] [vk] memory pool 0x40add3f000+0x1000 placed when the GPU was given 0x40add3f000+0x20 (a buffer; 0.2 ms)
+[dm] [vk] compute warm-up: 68 of the library's 72 compute shaders made ahead in 0.1 s (4 already there, 0 left out as long on this driver, 0 not made, 0 left after a build past DM_VK_CS_WARM stop=1000)
+[dm] shared font type 4 (Korean): /data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/cjk_kr.ttf, 3672144 bytes
+[dm] shared font type 2 (ExtChineseSimplified): /data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/cjk_sc_ext.ttf, 124028 bytes
+[dm] shared font type 1 (ChineseSimplified): /data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/cjk_sc.ttf, 7848200 bytes
+[dm] shared font type 3 (ChineseTraditional): /data/user/0/dev.nxnative.android.peanuts/files/firmware/fonts/cjk_tc.ttf, 3580260 bytes
+[dm] shared font: the TTF itself (SDK 7, main imports ScalableFontEngineHelper::Decode)
+[dm] [nvn] memory pool 0x40755c0858 size 0x400000 flags 0x22: GPU address 0x4075aa4000 is 0x4000 past a 64 KB boundary (hardware: big-page aligned); 3 such pools so far
+[dm] [vk] memory pool 0x4075aa4000+0x400000 placed when the GPU was given 0x4075aa4000+0x400000 (a linear texture; 4.4 ms)
+[dm] [nvn] TextureViewSetSwizzle not identity (1 1 1 2): remapped with a Metal view when sampling
+[dm] [nvn] memory pool 0x40755d9958 size 0x100000 flags 0x22: GPU address 0x407639b000 is 0xb000 past a 64 KB boundary (hardware: big-page aligned); 4 such pools so far
+[dm] [vk] memory pool 0x407639b000+0x100000 placed when the GPU was given 0x407639b000+0x100000 (a linear texture; 1.0 ms)
+[dm] oe::SetFocusHandlingMode 0 (suspended out of focus, no focus notifications)
+[dm] MapMemory 0x4023c88000 <- 0x407c2cc000 +0x1000
+[dm] hid supported controller styles 0x7
+[dm] hid: controllers reported from now on (the game set its supported styles)
+[dm] hid supported controller ids 0x101 (bit n: No n+1, bit 8 Handheld, bit 9 Other)
+[dm] [nvn] memory pool 0x4061827980 size 0x80000 flags 0x22: GPU address 0x4061828000 is 0x8000 past a 64 KB boundary (hardware: big-page aligned); 5 such pools so far
+[dm] [nvn] memory pool 0x40618ba150 size 0x80000 flags 0xa1: GPU address 0x40618bb000 is 0xb000 past a 64 KB boundary (hardware: big-page aligned); 6 such pools so far
+[dm] [nvn] memory pool 0x4061949cf0 size 0x80000 flags 0x22: GPU address 0x406194b000 is 0xb000 past a 64 KB boundary (hardware: big-page aligned); 7 such pools so far
+[dm] [vk] memory pool 0x406415a000+0x1000 placed when the GPU was given 0x406415a000+0x80 (a linear texture; 0.3 ms)
+[dm] [vk] replay worker: submissions and presents are replayed on their own thread, at most 1 frame behind the game (DM_VK_WORKER=0: inline)
+[dm] [vk] GPU waits across NVN queues: a wait parks its queue until its producer is replayed (DM_VK_EVENT_WAIT=0: every wait passes); a wait for an event the CPU sets is replayed at once and the GPU waits (DM_VK_EVENT_WAIT=2: parked)
+[dm] [vk] ADPF session: 3 threads, target 16.67 ms
+[dm] [vk] replay thread 17496: priority -8 (was -4; DM_VK_REPLAY_NICE=-8)
+[dm] [vk] GPU clock floor (KGSL): 100 % (highest): 0
+[dm] [peanuts] GPU clock floor beat: kernel context 31 with KGSL_CONTEXT_PWR_CONSTRAINT, highest clock; one CP_NOP per replayed submission, at most every 8 ms (PN_GPU_FLOOR_BEAT=0: off)
+[dm] [peanuts] GPU clock floor beat: first command submitted (timestamp 1)
+[dm] [vk] GPU time: timestamps at 52.08 ns a tick
+[dm] [vk] counter timestamps: GPU time of their place in the submission (the host's default; DM_NVN_GPU_TS=segment / submission)
+[dm] [vk] command encoder: the replay thread's Vulkan commands are recorded on a thread of their own (DM_VK_ENC=0: on the replay thread)
+[dm] [vk] ADPF session: 4 threads, target 16.67 ms
+[dm] [vk] texture serial 153 4x4 format 0x25: 64 bytes uploaded from guest memory
+[dm] [gate] DM_VK_TEX_LINGER_FRESH=0: its default before epoch 2, which this game's baseline 0 has not taken
+[dm] [vk] placed memory: 1 give-backs: 0.0 MiB non-zero of 0.0 MiB (0% skipped), 0 ms copying; waited for the GPU 0 ms, for the placement lock 0 ms
+[dm] [vk] pool memory 0x406415a000+0x1000 given back as anonymous memory (0.22 GiB placed)
+[dm] [nvn] memory pool 0x4064158bb0 size 0x56000 flags 0x21: GPU address 0x4064159000 is 0x9000 past a 64 KB boundary (hardware: big-page aligned); 8 such pools so far
+[dm] [vk] memory pool 0x40643e3000+0x40000 placed when the GPU was given 0x40643e3000+0x40000 (a linear texture; 0.5 ms)
+[dm] [vk] texture serial 161 256x256 format 0x25: 262144 bytes uploaded from guest memory
+[dm] [vk] placed memory: 2 give-backs: 0.3 MiB non-zero of 0.3 MiB (0% skipped), 1 ms copying; waited for the GPU 0 ms, for the placement lock 0 ms
+[dm] [vk] pool memory 0x40643e3000+0x40000 given back as anonymous memory (0.22 GiB placed)
+[dm] [vk] memory pool 0x40643b3000+0x10000 placed when the GPU was given 0x40643b3000+0x10000 (a linear texture; 0.3 ms)
+[dm] [vk] texture serial 162 128x128 format 0x25: 65536 bytes uploaded from guest memory
+[dm] [vk] placed memory: 3 give-backs: 0.3 MiB non-zero of 0.3 MiB (0% skipped), 1 ms copying; waited for the GPU 0 ms, for the placement lock 0 ms
+[dm] [vk] pool memory 0x40643b3000+0x10000 given back as anonymous memory (0.22 GiB placed)
+[dm] [vk] texture serial 163 64x64 format 0x25: 16384 bytes uploaded from guest memory
+[dm] [vk] placed memory: the driver keeps a pool's range reserved after vkFreeMemory (4 give-backs; its line: 40643a7000-40643ab000 ---p 00000000 00:00 0 ): no hole can open, the range is no longer checked against the text
+[dm] [vk] placed memory: 4 give-backs: 0.3 MiB non-zero of 0.3 MiB (0% skipped), 2 ms copying; waited for the GPU 0 ms, for the placement lock 0 ms
+[dm] [vk] pool memory 0x40643a7000+0x4000 given back as anonymous memory (0.22 GiB placed)
+[dm] [vk] placed memory: protections from the snapshot, 1 reads of the text for 64 answers (63 hits)
+[dm] [nvn] memory pool 0x4066799800 size 0x870000 flags 0xa1: GPU address 0x406679a000 is 0xa000 past a 64 KB boundary (hardware: big-page aligned); 16 such pools so far
+[dm] [nvn] memory pool 0x4067a64ea0 size 0x14000 flags 0xa1: GPU address 0x4067a66000 is 0x6000 past a 64 KB boundary (hardware: big-page aligned); 32 such pools so far
+[dm] [nvn] memory pool 0x406922cd70 size 0xa0000 flags 0xa1: GPU address 0x406922e000 is 0xe000 past a 64 KB boundary (hardware: big-page aligned); 64 such pools so far
+[dm] [vk] target 1920x1080 VkFormat 37 (format list): 8355840 bytes (4.03 a texel)
+[dm] [vk] target 1920x1080 VkFormat 97: 16711680 bytes (8.06 a texel)
+[dm] [vk] target 1920x1080 VkFormat 129: 8527872 bytes (4.11 a texel)
+[dm] [vk] target 1920x1080 VkFormat 97: 16711680 bytes (8.06 a texel)
+[dm] [vk] target 1920x1080 VkFormat 37 (format list): 8355840 bytes (4.03 a texel)
+[dm] [vk] target 1920x1080 VkFormat 37 (format list): 8355840 bytes (4.03 a texel)
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/1.nup:aoc/1: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/1.nup:aoc/1: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs mount aoc1: → /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/1.nup:aoc/1 (read-only)
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/2.nup:aoc/2: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs NUP /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/2.nup:aoc/2: 2 entries, 0 compressed files (decompressed when opened, cache 128 MiB)
+[dm] fs mount aoc2: → /data/user/0/dev.nxnative.android.peanuts/files/aoc/01008DB008C2C000/2.nup:aoc/2 (read-only)
+[dm] [vk] 0.26 GiB of memory pools is placed Vulkan memory (19 pools whole, 0 by parts; 128 pools, 0.46 GiB not placed: no GPU address taken in them yet)
+[dm] [nvn] memory pool 0x407f568270 size 0x10000 flags 0x22: GPU address 0x407f8f7000 is 0x7000 past a 64 KB boundary (hardware: big-page aligned); 128 such pools so far
+[dm] MapMemory 0x402fdc0000 <- 0x40772d2000 +0x8000
+[dm] MapMemory 0x4027e9a000 <- 0x40784db000 +0x8000
+[dm] MapMemory 0x40211ce000 <- 0x4078ce4000 +0x4000
+[dm] MapMemory 0x40281a8000 <- 0x4078ce9000 +0x8000
+[dm] MapMemory 0x4020c52000 <- 0x4078cf2000 +0x8000
+[dm] [nvn] memory pool 0x403117e068 size 0x16000 flags 0x21: GPU address 0x403117f000 is 0xf000 past a 64 KB boundary (hardware: big-page aligned); 256 such pools so far
+[dm] account: 3 user(s), the game starts with <removed>
+[dm] ToCalendarTime: first conversion 1798262717 → 2026-12-25 23:25 (time zone CST, offset -21600 s)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] fs asks whether save data exists (user): yes
+[dm] fs save data of another user: /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/saves/01008DB008C2C000_user_<user> (save sync, DM_SAVE_SYNC, covers the first user's save only)
+[dm] fs mount save0: → /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/saves/01008DB008C2C000_user_<user>.work (transactional save: work directory, swapped in atomically on Commit)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] MapMemory 0x4028c55000 <- 0x40753c0000 +0x10000
+[dm] MapMemory 0x402f18d000 <- 0x40753d1000 +0x10000
+[dm] MapMemory 0x4027dd8000 <- 0x40753e2000 +0x10000
+[dm] UnmapMemory 0x402f18d000 -> 0x40753d1000 +0x10000 (contents copied back)
+[dm] UnmapMemory 0x4027dd8000 -> 0x40753e2000 +0x10000 (contents copied back)
+[dm] UnmapMemory 0x4028c55000 -> 0x40753c0000 +0x10000 (contents copied back)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] WindowCrop 0,0 1920x1080
+[dm] [nvn] present tick 60 Hz, interval mode game (original semantics) (game profile present_interval; present interval set by the game 1; window, fixed 60 Hz)
+[dm] audio #0 OpenAudioOut (default) channels 6 real output (call site main+0x3a60d0)
+[dm] [vk] ADPF session: 5 threads, target 16.67 ms
+[dm] [nvn] present thread: ADPF performance hint session and display priority in place of the time-constraint policy (period 33.333 ms)
+[dm] [nvn] the game sets present interval 1 → 2 (from ?+0)
+[dm] main: Game Freak frame time of interval 2 33333334 → 33333333 (30 fps) (DM_FPS_TARGET)
+[dm] [nvn] call counts off (DM_NVN_TSV_CALLS=1 turns them on)
+[dm] [gate] DM_VK_IMG_DEAD=0: its default before epoch 2, which this game's baseline 0 has not taken
+[dm] [vk] image cache limit 5147 MiB: images 133 MiB, MemTotal 11265 MiB, MemAvailable 5979 MiB (reserve 512), image heap 8448 MiB, budget 5870 MiB, usage 489 MiB
+[dm] [vk] image family: texture serial 95 1920x1080 format 0x38 at pool 0x40846794d0 + 0x11740000: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] image family: texture serial 143 1920x1080 format 0x12 at pool 0x40846794d0 + 0x9217c00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] image family: texture serial 119 1920x1080 format 0x3f at pool 0x40846794d0 + 0xde07e00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] image family: texture serial 122 1920x1080 format 0x2c at pool 0x40846794d0 + 0xcd27e00: made the family's allocation (15.9 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] memory: placed pools 278 MiB, images 222 MiB (115), sparse tile blocks 0 MiB, scratch 16 MiB (1 blocks): 516 MiB
+[dm] [vk] image family: texture serial 125 1920x1080 format 0x25 at pool 0x40846794d0 + 0xc4b7e00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] sampler ID 256: VkFormat 95 does not support its filter (min 5, mag 1); nearest sampling for this view
+[dm] [vk] image family: texture serial 107 960x540 format 0x29 at pool 0x40846794d0 + 0xf9b0000: made the family's allocation (4.0 MiB; the family's largest description 960x540; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] image family: texture serial 131 1920x1080 format 0x38 at pool 0x40846794d0 + 0xb3d7e00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] image family: texture serial 819 1920x1080 format 0x25 at pool 0x40846794d0 + 0x5f6f400: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] converting texture copy: scratch image of Vulkan format 43 1920x1080 (8.0 MiB)
+[dm] [vk] image family: texture serial 822 1920x1080 format 0x25 at pool 0x40846794d0 + 0x56ff400: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] [vk] overlay: drawn by the present (DM_VK_OVERLAY=0: the launcher's views)
+[dm] [vk] window frame rate 30 fps
+[dm] audio #0 AAudio stream: 48000 Hz, 2 channels, burst 960 frames, buffer 2886 frames (asked 3840), not low latency, shared, device 2
+[dm] audio #0 Start (call site main+0x3a65d0)
+[dm] [peanuts] companion: the save folder is the starting user's, /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/saves/01008DB008C2C000_user_<user>
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [longframe] frame 1 (2.86 s) whole frame 35.5 ms, submit+present 0.1 ms, GPU 8.1 ms (busy; span 8.1 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 31 first + 0 re-uploads, 0.4 MB / 3.1 ms; draws with a hybrid pipeline 0
+[dm] [longframe] frame 3 (2.90 s) whole frame 27.5 ms, submit+present 0.0 ms, GPU 6.8 ms (busy; span 6.8 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 12.5; this thread's CPU -1.0, process CPU 53.2; page faults 0 major / 2159 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 11.5 (longest 5.9), sleeps 0.0, service waits 12.6; game waited for the replay worker 0.0, replay recording 7.3 (its CPU 0.5), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 2.1 ms (2 pools, 2.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 4 (2.93 s) whole frame 28.7 ms, submit+present 0.0 ms, GPU 6.7 ms (busy; span 6.7 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 22.9; this thread's CPU -1.0, process CPU 44.1; page faults 0 major / 802 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 1222.3 (longest 1108.9: condvar, ended by 0x1001 'main thread'), sleeps 37.3, service waits 0.0; game waited for the replay worker 0.0, replay recording 0.8 (its CPU 0.7), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 5 (2.96 s) whole frame 33.9 ms, submit+present 0.0 ms, GPU 7.2 ms (busy; span 7.2 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 24.7; this thread's CPU 3.2, process CPU 58.4; page faults 0 major / 2075 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 30.7 (longest 25.0: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 0.7 (its CPU 0.6), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 6 (3.00 s) whole frame 32.2 ms, submit+present 0.0 ms, GPU 6.9 ms (busy; span 6.9 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 15 first + 0 re-uploads, 4.2 MB / 1.6 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 23.8; this thread's CPU 1.2, process CPU 61.4; page faults 0 major / 2484 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 30.9 (longest 24.0: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 8.2 (its CPU 8.1), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 15, 2.8 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 7 (3.03 s) whole frame 33.3 ms, submit+present 0.0 ms, GPU 7.7 ms (busy; span 7.7 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 29.2; this thread's CPU 1.4, process CPU 60.2; page faults 0 major / 2647 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 32.1 (longest 29.3: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 1.0 (its CPU 0.9), replay waited for the encoder 0.1, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 8 (3.07 s) whole frame 35.3 ms, submit+present 0.0 ms, GPU 6.9 ms (busy; span 6.9 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 25.9; this thread's CPU -1.0, process CPU 62.1; page faults 0 major / 1927 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 26.6 (longest 6.5), sleeps 0.0, service waits 126.8; game waited for the replay worker 0.0, replay recording 1.0 (its CPU 0.9), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 9 (3.10 s) whole frame 33.0 ms, submit+present 0.0 ms, GPU 6.4 ms (busy; span 6.4 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 25.5; this thread's CPU -1.0, process CPU 54.0; page faults 0 major / 2150 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 208.4 (longest 29.6: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 0.7 (its CPU 0.7), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 10 (3.13 s) whole frame 32.1 ms, submit+present 0.0 ms, GPU 7.0 ms (busy; span 7.0 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 28.8; this thread's CPU 2.3, process CPU 50.5; page faults 0 major / 128 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 30.3 (longest 29.3: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 0.8 (its CPU 0.8), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [longframe] frame 11 (3.16 s) whole frame 33.4 ms, submit+present 0.0 ms, GPU 6.5 ms (busy; span 6.5 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 29.9; this thread's CPU -1.0, process CPU 52.1; page faults 0 major / 129 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 126.9 (longest 30.2: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 1.1 (its CPU 0.9), replay waited for the encoder 0.1, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [longframe] frame 12 (3.20 s) whole frame 36.2 ms, submit+present 0.1 ms, GPU 6.6 ms (busy; span 6.6 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 30.6; this thread's CPU 2.7, process CPU 61.3; page faults 0 major / 123 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 33.8 (longest 30.6: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 1.0 (its CPU 0.8), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] display refresh 60.00 Hz
+[dm] [vk] fps: 32.8 game frames a second (30.5 ms), 32.8 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] memory maps: 4852 of 65530 (vm.max_map_count, 7 %): placed memory 204 in 204 segments (0 split, 0 pieces more than one each), guest block anonymous 235, outside the guest block 4413 (1418 of them kgsl); dirty tracking by pages of 4 KiB; read in 7.6 ms (DM_VK_MAPS); the driver's CPU maps kept after vkUnmapMemory 0 of 233
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 153 (5.0 s): interval 2 100 %; 30.3 fps; GPU busy p50/p90 6.2/6.7 ms, recording start to GPU end p50/p90 8.0/9.0 ms; replay recording 1.2 ms a frame (its CPU 1.1), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 940/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 153, a frame: recording 1.2 ms = draws 0.5 + texture prepare 0.0 + submission start 0.2 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.2) + commit 0.4 (encoder drain 0.2, uploads 0.0, queue submit 0.1) + other records 0.1; all queue submits 1.2 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 0.6 ms (its submit 0.1, vkQueuePresentKHR 0.5) and the GPU clock floor 0.0; replay thread from the next line; encoder from the next line; encoder calls ms (count): push descriptors 0.11 (33), draws 0.11 (33), pipelines 0.06 (29), vertex/index buffers 0.01 (41), sets+constants 0.00 (0), dynamic state 0.01 (93), passes 0.07 (10), barriers 0.01 (33), copies/clears 0.08 (24), part submits 0.00 (2); draw path 15.61 us a draw (1 in 16 timed: resolve 0.62, layout 0.41, images+pass+key 4.19, vertex input 0.30, pipeline 1.30, sets 4.70, vertex buffers+dynamic 3.28, draw 0.60; sets: walk 0.97, writes 1.87 (1.2 images 0.55, driver segments 0.16), push 1.95); vertex input kept 13 % (DM_VK_VIN_SKIP), vertex buffers kept 13 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] input: phone gyroscope: 221 samples a second, the longest gap 4.6 ms; a sample arrives 1.9 ms after it was measured on average, 12.5 ms at most
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 300: frame time p50 33.28 / p95 35.71 / max 37.57 ms (299 frames); frame work p50 33.14 / p95 35.57 / max 37.44 ms (299 frames); NVN submit+present p50 0.04 / p95 0.11 / max 0.32 ms (299 frames); GPU p50 6.31 / p95 6.81 / max 13.44 ms (292 frames);
+[dm] [vk] shader parts: 17636 programs of the profile (17636 prepared), 386 set by the game, 0 of them new to the lists (0 compiled in the background, 0 ms); pipelines linked on the frame path 0 (0.0 ms in all, longest 0.00 ms), misses the cache had no parts for 0; parts fetched from the cache 0, not there 0 (0.0 ms in all, longest 0.00 ms; missing: pre-rasterization 0, fragment shader 0); misses by the lists: program in none 0, listed with another state 0, listed as drawn 0; pipeline states filled on the frame path 0 (0.0 ms in all, longest 0.00 ms)
+[dm] [nvn] pipelines up to frame 300: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 300: >16.7ms 298 / 299 frames, p99 37.33 ms
+[dm] [nvn] on-screen up to frame 300: 288 frames, dropped 0 (discarded 0), p99 49.95 ms; footprint 1852 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 300: refresh 16.651 ms (60.06 Hz, measured); acquire pacer 33.302 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 6 / 277 / 5 / 0 frames, no timing 2, discarded 0; desired present times on the grid: 268 of 299 presents, 1 started over late; companion loaded, its page asked for 269 times
+[dm] [nvn] packaged textures: first uploads 46, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] command encoder per frame: 289 calls (0 made directly to keep order), busy 0.61 ms; the replay thread waited 0.12 ms (0.3 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 87/0/0/0/13 %; recording start to GPU end p90 9.4 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 27.2, 27.2 taken inside it (DM_VK_BAR_KEEP), 1.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 47.7 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 300: busy 1.7 ms a frame (submissions 1.6), idle 34.0; the game waited 0.0 ms a frame for the worker
+[dm] [vk] pace up to frame 304 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.4/6.6 ms, recording start to GPU end p50/p90 8.3/9.5 ms; replay recording 1.5 ms a frame (its CPU 1.2), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1017/0 844/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 304, a frame: recording 1.5 ms = draws 0.7 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.5 (encoder drain 0.3, uploads 0.0, queue submit 0.1) + other records 0.2; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 0.8 ms (its submit 0.1, vkQueuePresentKHR 0.7) and the GPU clock floor 0.0; replay thread on a core 1.4 ms, waited for a core 0.2 ms, 3 blocked / 1 preempted switches; encoder on a core 1.0 ms, waited for a core 0.1 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.15 (33), draws 0.00 (33), pipelines 0.10 (29), vertex/index buffers 0.01 (41), dynamic state 0.01 (90), passes 0.03 (10), barriers 0.02 (27), copies/clears 0.09 (19), part submits 0.00 (2); draw path 19.88 us a draw (1 in 16 timed: resolve 0.68, layout 0.45, images+pass+key 4.09, vertex input 0.33, pipeline 2.63, sets 4.01, vertex buffers+dynamic 6.81, draw 0.65; sets: walk 1.10, writes 2.20 (1.2 images 0.56, driver segments 0.26), push 1.44); vertex input kept 12 % (DM_VK_VIN_SKIP), vertex buffers kept 12 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 455 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.3/6.5 ms, recording start to GPU end p50/p90 8.9/10.5 ms; replay recording 2.1 ms a frame (its CPU 1.5), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1113/0 844/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 455, a frame: recording 2.1 ms = draws 0.8 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.5, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.1, vkQueuePresentKHR 1.1) and the GPU clock floor 0.0; replay thread on a core 1.8 ms, waited for a core 0.4 ms, 3 blocked / 2 preempted switches; encoder on a core 1.2 ms, waited for a core 0.3 ms, 1 blocked / 2 preempted switches; encoder calls ms (count): push descriptors 0.18 (33), draws 0.00 (33), pipelines 0.15 (29), vertex/index buffers 0.01 (41), dynamic state 0.02 (90), passes 0.03 (10), barriers 0.03 (27), copies/clears 0.12 (19), part submits 0.00 (2); draw path 24.76 us a draw (1 in 16 timed: resolve 1.28, layout 0.71, images+pass+key 7.00, vertex input 0.49, pipeline 2.15, sets 6.06, vertex buffers+dynamic 5.50, draw 1.22; sets: walk 1.57, writes 4.31 (1.2 images 0.88, driver segments 1.45), push 1.20); vertex input kept 12 % (DM_VK_VIN_SKIP), vertex buffers kept 12 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 30.0 game frames a second (33.3 ms), 30.0 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] audio #0 device callbacks 2000: 6–960 frames each, 4.0 blocks queued on average at callback; in these 2000, 2 underruns, 35.0 ms zero-padded
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pipeline cache: 24322637 bytes written to /storage/emulated/0/Android/data/dev.nxnative.android.peanuts/files/temp/01008DB008C2C000/vk_pipelines-Turnip_Adreno_Driver_T31v2_Mr_Purple_666_-fp0.bin (2650 pipelines made this run), prewarm list 0 keys, 173 ms (on the saver thread)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 600: frame time p50 33.33 / p95 35.11 / max 36.74 ms (300 frames); frame work p50 33.23 / p95 35.02 / max 36.64 ms (300 frames); NVN submit+present p50 0.04 / p95 0.08 / max 0.95 ms (300 frames); GPU p50 6.24 / p95 6.49 / max 6.82 ms (300 frames);
+[dm] [nvn] pipelines up to frame 600: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 600: >16.7ms 300 / 300 frames, p99 35.96 ms
+[dm] [nvn] on-screen up to frame 600: 300 frames, dropped 0 (discarded 0), p99 33.31 ms; footprint 1820 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 600: refresh 16.651 ms (60.06 Hz, measured); acquire pacer 33.302 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 300 / 0 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 293 times
+[dm] [nvn] translation up to frame 600: submit per frame CPU 0.030 ms, 33 draws per frame
+[dm] [nvn] packaged textures: first uploads 46, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 600: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.0, mprotect calls 0.0 pages 0.0 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 117
+[dm] [vk] replay up to frame 600: per frame 33 draws, 5 render passes, 17 clears / copies (8 in a pass), 28 barriers (15 full, 13 scoped), 0 inline uniform updates, 1.0 submissions (1.0 parts); recording 1.76 ms a frame (53.35 us a draw)
+[dm] [vk] command encoder per frame: 284 calls (0 made directly to keep order), busy 0.99 ms; the replay thread waited 0.29 ms (0.5 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 10.7 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 27.0, 27.0 taken inside it (DM_VK_BAR_KEEP), 1.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 48.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 38 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 600: busy 2.2 ms a frame (submissions 2.0), idle 31.1; the game waited 0.0 ms a frame for the worker
+[dm] [vk] pace up to frame 606 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.2/6.4 ms, recording start to GPU end p50/p90 8.7/10.1 ms; replay recording 2.0 ms a frame (its CPU 1.4), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1017/0 940/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 606, a frame: recording 2.0 ms = draws 0.8 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.5, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.1, vkQueuePresentKHR 1.1) and the GPU clock floor 0.0; replay thread on a core 1.6 ms, waited for a core 0.5 ms, 3 blocked / 3 preempted switches; encoder on a core 1.2 ms, waited for a core 0.3 ms, 1 blocked / 2 preempted switches; encoder calls ms (count): push descriptors 0.19 (33), draws 0.00 (33), pipelines 0.14 (29), vertex/index buffers 0.01 (41), dynamic state 0.02 (90), passes 0.04 (10), barriers 0.03 (27), copies/clears 0.12 (19), part submits 0.00 (2); draw path 24.36 us a draw (1 in 16 timed: resolve 1.01, layout 1.20, images+pass+key 6.40, vertex input 0.42, pipeline 2.29, sets 5.81, vertex buffers+dynamic 6.13, draw 0.81; sets: walk 1.40, writes 2.74 (1.2 images 0.69, driver segments 0.30), push 2.58); vertex input kept 12 % (DM_VK_VIN_SKIP), vertex buffers kept 12 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 757 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.3/6.5 ms, recording start to GPU end p50/p90 9.0/10.4 ms; replay recording 2.0 ms a frame (its CPU 1.5), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1017/0 844/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 757, a frame: recording 2.0 ms = draws 1.0 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.5, uploads 0.0, queue submit 0.1) + other records 0.1; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.3 ms (its submit 0.2, vkQueuePresentKHR 1.1) and the GPU clock floor 0.0; replay thread on a core 1.7 ms, waited for a core 0.5 ms, 3 blocked / 2 preempted switches; encoder on a core 1.2 ms, waited for a core 0.4 ms, 1 blocked / 2 preempted switches; encoder calls ms (count): push descriptors 0.20 (33), draws 0.00 (33), pipelines 0.15 (29), vertex/index buffers 0.01 (41), dynamic state 0.02 (90), passes 0.03 (10), barriers 0.03 (27), copies/clears 0.13 (19), part submits 0.00 (2); draw path 30.01 us a draw (1 in 16 timed: resolve 0.93, layout 1.66, images+pass+key 8.38, vertex input 0.46, pipeline 5.13, sets 6.39, vertex buffers+dynamic 5.85, draw 0.88; sets: walk 2.65, writes 4.47 (1.2 images 0.81, driver segments 1.69), push 1.38); vertex input kept 12 % (DM_VK_VIN_SKIP), vertex buffers kept 12 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 900: frame time p50 33.38 / p95 35.29 / max 38.12 ms (300 frames); frame work p50 33.28 / p95 35.21 / max 38.04 ms (300 frames); NVN submit+present p50 0.04 / p95 0.08 / max 1.62 ms (300 frames); GPU p50 6.30 / p95 6.56 / max 7.01 ms (300 frames);
+[dm] [nvn] pipelines up to frame 900: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 900: >16.7ms 300 / 300 frames, p99 36.50 ms
+[dm] [nvn] on-screen up to frame 900: 300 frames, dropped 0 (discarded 0), p99 33.31 ms; footprint 1822 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 900: refresh 16.652 ms (60.05 Hz, measured); acquire pacer 33.303 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 300 / 0 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 292 times
+[dm] [nvn] translation up to frame 900: submit per frame CPU 0.031 ms, 33 draws per frame
+[dm] [nvn] packaged textures: first uploads 46, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 900: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.0, mprotect calls 0.0 pages 0.0 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 117
+[dm] [vk] replay up to frame 900: per frame 33 draws, 5 render passes, 17 clears / copies (8 in a pass), 28 barriers (15 full, 13 scoped), 0 inline uniform updates, 1.0 submissions (1.0 parts); recording 1.70 ms a frame (51.61 us a draw)
+[dm] [vk] command encoder per frame: 284 calls (0 made directly to keep order), busy 1.02 ms; the replay thread waited 0.27 ms (0.5 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 10.4 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 27.0, 27.0 taken inside it (DM_VK_BAR_KEEP), 1.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 48.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 38 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 900: busy 2.2 ms a frame (submissions 2.0), idle 31.1; the game waited 0.0 ms a frame for the worker
+[dm] [vk] pace up to frame 908 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.2/6.5 ms, recording start to GPU end p50/p90 8.7/10.1 ms; replay recording 1.9 ms a frame (its CPU 1.5), 33 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1017/0 844/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 908, a frame: recording 1.9 ms = draws 0.8 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.5, uploads 0.0, queue submit 0.1) + other records 0.2; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.1, vkQueuePresentKHR 1.1) and the GPU clock floor 0.0; replay thread on a core 1.7 ms, waited for a core 0.4 ms, 3 blocked / 2 preempted switches; encoder on a core 1.2 ms, waited for a core 0.3 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.21 (33), draws 0.00 (33), pipelines 0.18 (29), vertex/index buffers 0.01 (41), dynamic state 0.02 (90), passes 0.03 (10), barriers 0.03 (27), copies/clears 0.14 (19), part submits 0.00 (2); draw path 25.00 us a draw (1 in 16 timed: resolve 0.93, layout 0.66, images+pass+key 8.60, vertex input 0.46, pipeline 2.03, sets 4.62, vertex buffers+dynamic 6.06, draw 1.16; sets: walk 1.53, writes 3.00 (1.2 images 0.79, driver segments 0.31), push 1.10); vertex input kept 12 % (DM_VK_VIN_SKIP), vertex buffers kept 12 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [peanuts] companion ticks: 1797 in 30.0 s (9 with the page not shown), 5.51 ms each on average, longest 68.44 ms, 33.0% of one core; the game's threads stopped for writes 0 times since the start (0 given up), longest 0.00 ms; reads a tick: 73 from the cache (223 ranges), 70 through the kernel (70 bytes), 0 refused; kernel-read near 0x7b0bc00000 [r-xp (anonymous, no name)], 0x7b0fb00000 [rw-p (anonymous, no name)]
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 30.1 game frames a second (33.2 ms), 30.1 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] input: on-screen controls feel: two buttons at once 50 %, D-pad diagonals 80 %, D-pad slide on, finger point, contact size 100 %
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [gate] DM_VK_REUP_SAME=0: its default before epoch 3, which this game's baseline 0 has not taken
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1058 (5.0 s): interval 2 100 %; 29.8 fps; GPU busy p50/p90 6.3/6.5 ms, recording start to GPU end p50/p90 8.8/10.4 ms; replay recording 2.1 ms a frame (its CPU 1.5), 32 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1536/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1058, a frame: recording 2.1 ms = draws 0.9 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.6 (encoder drain 0.4, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.1, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 1.7 ms, waited for a core 0.5 ms, 3 blocked / 2 preempted switches; encoder on a core 1.2 ms, waited for a core 0.3 ms, 1 blocked / 2 preempted switches; encoder calls ms (count): push descriptors 0.20 (32), draws 0.20 (32), pipelines 0.12 (27), vertex/index buffers 0.01 (40), dynamic state 0.04 (92), passes 0.20 (10), barriers 0.02 (27), copies/clears 0.13 (19), part submits 0.00 (2); draw path 27.43 us a draw (1 in 16 timed: resolve 0.93, layout 0.65, images+pass+key 6.92, vertex input 0.44, pipeline 2.16, sets 7.25, vertex buffers+dynamic 7.71, draw 0.87; sets: walk 2.14, writes 4.70 (1.2 images 0.82, driver segments 1.84), push 2.01); vertex input kept 14 % (DM_VK_VIN_SKIP), vertex buffers kept 14 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] audio #0 device callbacks 4000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] MapMemory 0x4029cae000 <- 0x40b8533000 +0x100000
+[dm] oe library applet: software keyboard
+[dm] oe focus state → 2 (library applet open)
+[dm] swkbd: ShowKeyboardArg work buffer at +0x4d0; text check called (flag +0x3d0, callback +0x3d8, with user data +0xffffffff / +0xffffffff)
+[dm] audio #0 device callbacks 6000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] swkbd: title '¿Cómo te llamas?' initial '' limit 12 min 1 → OK 'ñññp'
+[dm] ngc: ProfanityFilter host vtable of 9 slots (3 matched to the class's methods)
+[dm] swkbd: the game's text check accepted the text
+[dm] oe focus state → 1 (library applet closed)
+[dm] UnmapMemory 0x4029cae000 -> 0x40b8533000 +0x100000 (contents copied back)
+[dm] [vk] pace up to frame 1097 (21.8 s): interval 2 100 %; 1.8 fps; GPU busy p50/p90 6.6/6.8 ms, recording start to GPU end p50/p90 8.7/11.1 ms; replay recording 1.5 ms a frame (its CPU 1.0), 26 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1651/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1097, a frame: recording 1.5 ms = draws 0.4 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.6, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.2, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 1.1 ms, waited for a core 0.3 ms, 3 blocked / 1 preempted switches; encoder on a core 1.0 ms, waited for a core 0.5 ms, 2 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.25 (26), draws 0.20 (26), pipelines 0.06 (22), vertex/index buffers 0.01 (33), dynamic state 0.01 (88), passes 0.16 (10), barriers 0.02 (26), copies/clears 0.08 (19), part submits 0.00 (2); draw path 16.13 us a draw (1 in 16 timed: resolve 0.61, layout 0.41, images+pass+key 3.82, vertex input 0.28, pipeline 1.31, sets 7.03, vertex buffers+dynamic 1.98, draw 0.51; sets: walk 1.02, writes 1.95 (1.2 images 0.46, driver segments 0.26), push 4.75); vertex input kept 17 % (DM_VK_VIN_SKIP), vertex buffers kept 17 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] [vk] fps: 1.0 game frames a second (31.8 ms), 1.0 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [longframe] frame 1096 (59.83 s) whole frame 20563.8 ms, submit+present 0.0 ms, GPU 6.9 ms (busy; span 6.9 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 0.0; this thread's CPU -1.0, process CPU 12098.4; page faults 0 major / 3034 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 98; guest waits 20592.9 (longest 20555.8: condvar, ended by 0x1002 'JobThread1'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 1.0 (its CPU 0.8), replay waited for the encoder 0.1, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [vk] image family: texture serial 1183 1920x1080 format 0x12 at pool 0x40846794d0 + 0x4e81200: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] image family: texture serial 113 1920x1080 format 0x3f at pool 0x40846794d0 + 0xeee7e00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 1200: frame time p50 33.26 / p95 36.12 / max 20563.82 ms (300 frames); frame work p50 33.17 / p95 36.02 / max 20563.72 ms (300 frames); NVN submit+present p50 0.04 / p95 0.92 / max 7.44 ms (300 frames); GPU p50 6.40 / p95 12.41 / max 13.16 ms (300 frames);
+[dm] [vk] shader parts: 17636 programs of the profile (17636 prepared), 418 set by the game, 0 of them new to the lists (0 compiled in the background, 0 ms); pipelines linked on the frame path 0 (0.0 ms in all, longest 0.00 ms), misses the cache had no parts for 0; parts fetched from the cache 0, not there 0 (0.0 ms in all, longest 0.00 ms; missing: pre-rasterization 0, fragment shader 0); misses by the lists: program in none 0, listed with another state 0, listed as drawn 0; pipeline states filled on the frame path 0 (0.0 ms in all, longest 0.00 ms)
+[dm] [nvn] pipelines up to frame 1200: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 1200: >16.7ms 299 / 300 frames, p99 40.50 ms
+[dm] [nvn] on-screen up to frame 1200: 300 frames, dropped 1 (discarded 0), p99 33.31 ms; footprint 1830 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 1200: refresh 16.651 ms (60.06 Hz, measured); acquire pacer 33.303 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 299 / 0 / 1 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 1 started over late; companion loaded, its page asked for 890 times
+[dm] [nvn] translation up to frame 1200: submit per frame CPU 0.030 ms, 41 draws per frame
+[dm] [nvn] packaged textures: first uploads 128, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 131, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 1200: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.4, mprotect calls 0.0 pages 0.9 ms 0.000; uploads 0.02 MB; tracked images 1 (0 by the rule), GPU-written ranges 122
+[dm] [vk] replay up to frame 1200: per frame 41 draws, 7 render passes, 21 clears / copies (9 in a pass), 36 barriers (20 full, 16 scoped), 0 inline uniform updates, 1.0 submissions (1.0 parts); recording 1.81 ms a frame (43.96 us a draw)
+[dm] [vk] command encoder per frame: 387 calls (0 made directly to keep order), busy 0.88 ms; the replay thread waited 0.25 ms (0.4 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 12.6 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 33.3, 33.3 taken inside it (DM_VK_BAR_KEEP), 1.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 52.9 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 58 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 1200: busy 2.2 ms a frame (submissions 2.0), idle 99.4; the game waited 0.0 ms a frame for the worker
+[dm] [peanuts] companion ticks: 1792 in 30.0 s (0 with the page not shown), 6.33 ms each on average, longest 27.04 ms, 37.8% of one core; the game's threads stopped for writes 0 times since the start (0 given up), longest 0.00 ms; reads a tick: 74 from the cache (224 ranges), 70 through the kernel (70 bytes), 0 refused; kernel-read near 0x7b0fb00000 [rw-p (anonymous, no name)]
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1249 (5.0 s): interval 2 100 %; 30.2 fps; GPU busy p50/p90 11.9/12.4 ms, recording start to GPU end p50/p90 14.0/16.1 ms; replay recording 2.1 ms a frame (its CPU 1.6), 47 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 844/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1249, a frame: recording 2.1 ms = draws 1.1 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.5 (encoder drain 0.3, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.1 ms (its submit 0.2, vkQueuePresentKHR 0.9) and the GPU clock floor 0.0; replay thread on a core 1.9 ms, waited for a core 0.4 ms, 3 blocked / 1 preempted switches; encoder on a core 1.4 ms, waited for a core 0.2 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.08 (47), draws 0.20 (47), pipelines 0.17 (34), vertex/index buffers 0.02 (112), dynamic state 0.02 (149), passes 0.16 (18), barriers 0.03 (44), copies/clears 0.09 (32), part submits 0.00 (2); draw path 22.67 us a draw (1 in 16 timed: resolve 1.16, layout 0.43, images+pass+key 5.31, vertex input 0.46, pipeline 1.63, sets 7.48, vertex buffers+dynamic 5.31, draw 0.67; sets: walk 1.25, writes 5.12 (2.3 images 1.21, driver segments 0.47), push 2.00); vertex input kept 5 % (DM_VK_VIN_SKIP), vertex buffers kept 5 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] memory maps: 4893 of 65530 (vm.max_map_count, 7 %): placed memory 207 in 204 segments (1 split, 3 pieces more than one each), guest block anonymous 237, outside the guest block 4449 (1395 of them kgsl); dirty tracking by pages of 4 KiB; read in 10.9 ms (DM_VK_MAPS); the driver's CPU maps kept after vkUnmapMemory 0 of 233
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] memory pool 0x40c623e068 size 0x2c000 flags 0x21: GPU address 0x40c623f000 is 0xf000 past a 64 KB boundary (hardware: big-page aligned); 512 such pools so far
+[dm] [vk] placed memory: 284.3 MiB faulted in so far, 19.9 ms
+[dm] [vk] placed memory: 256 placements: allocation 45 ms, protections read 4 ms (14 lines of /proc/self/maps a read), copy 120 ms, maps 12 ms, prefault 20 ms, protections back 0 ms; 4893 memory maps of 65530 at the last count; waited for give-backs 0 ms (0); by ask: a buffer 218 (279 MiB), a linear texture 37 (5 MiB); placed again within 2 s of their give-back 15 (0 MiB)
+[dm] [longframe] frame 1372 (69.02 s) whole frame 59.4 ms, submit+present 0.0 ms, GPU 2.6 ms (busy; span 2.6 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 0.0; this thread's CPU 11.0, process CPU 91.6; page faults 0 major / 16636 minor; files: read 63.5 MB 47.1 ms, opens 0.0 ms; write faults 0; guest waits 48.4 (longest 47.3: condvar, ended by 0x1005 'FileManager'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 2.7 (its CPU 2.0), replay waited for the encoder 0.3, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1400 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 6.5/6.7 ms, recording start to GPU end p50/p90 8.9/10.7 ms; replay recording 1.9 ms a frame (its CPU 1.3), 9 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1113/0 940/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1400, a frame: recording 1.9 ms = draws 0.7 + texture prepare 0.1 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.7 (encoder drain 0.5, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 1.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.2, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 1.5 ms, waited for a core 0.4 ms, 3 blocked / 2 preempted switches; encoder on a core 1.0 ms, waited for a core 0.3 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.02 (9), draws 0.12 (9), pipelines 0.08 (6), vertex/index buffers 0.01 (19), dynamic state 0.02 (81), passes 0.20 (9), barriers 0.04 (54), copies/clears 0.17 (47), part submits 0.00 (2); draw path 71.04 us a draw (1 in 16 timed: resolve 1.89, layout 1.14, images+pass+key 36.09, vertex input 0.86, pipeline 3.17, sets 10.67, vertex buffers+dynamic 14.82, draw 1.81; sets: walk 2.48, writes 6.45 (1.6 images 1.65, driver segments 0.49), push 2.45); vertex input kept 0 % (DM_VK_VIN_SKIP), vertex buffers kept 0 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] [vk] image family: texture serial 1307 1920x1080 format 0x12 at pool 0x40846794d0 + 0x312ec00: made the family's allocation (8.0 MiB; the family's largest description 1920x1080; uncompressed) (DM_VK_IMG_FAMILY)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] input: phone gyroscope: 221 samples a second, the longest gap 5.3 ms; a sample arrives 1.9 ms after it was measured on average, 12.5 ms at most
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 1500: frame time p50 33.44 / p95 35.76 / max 59.44 ms (300 frames); frame work p50 33.34 / p95 35.65 / max 59.33 ms (300 frames); NVN submit+present p50 0.04 / p95 0.07 / max 2.86 ms (300 frames); GPU p50 6.61 / p95 12.96 / max 14.92 ms (300 frames);
+[dm] [vk] shader parts: 17636 programs of the profile (17636 prepared), 1151 set by the game, 0 of them new to the lists (0 compiled in the background, 0 ms); pipelines linked on the frame path 0 (0.0 ms in all, longest 0.00 ms), misses the cache had no parts for 0; parts fetched from the cache 0, not there 0 (0.0 ms in all, longest 0.00 ms; missing: pre-rasterization 0, fragment shader 0); misses by the lists: program in none 0, listed with another state 0, listed as drawn 0; pipeline states filled on the frame path 0 (0.0 ms in all, longest 0.00 ms)
+[dm] [nvn] pipelines up to frame 1500: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 1500: >16.7ms 299 / 300 frames, p99 39.10 ms
+[dm] [nvn] on-screen up to frame 1500: 300 frames, dropped 0 (discarded 0), p99 33.32 ms; footprint 2129 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 1500: refresh 16.652 ms (60.05 Hz, measured); acquire pacer 33.303 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 300 / 0 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 294 times
+[dm] [nvn] translation up to frame 1500: submit per frame CPU 0.030 ms, 91 draws per frame
+[dm] [nvn] packaged textures: first uploads 222, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 164, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 1500: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.1, mprotect calls 0.0 pages 0.2 ms 0.000; uploads 0.07 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 1500: per frame 91 draws, 21 render passes, 19 clears / copies (10 in a pass), 61 barriers (31 full, 30 scoped), 0 inline uniform updates, 1.0 submissions (1.3 parts); recording 1.99 ms a frame (21.74 us a draw)
+[dm] [vk] command encoder per frame: 901 calls (0 made directly to keep order), busy 1.07 ms; the replay thread waited 0.20 ms (0.4 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 12.8 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 38.9, 38.9 taken inside it (DM_VK_BAR_KEEP), 13.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 60.8 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 36 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 1500: busy 2.4 ms a frame (submissions 2.2), idle 30.9; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1551 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 12.7/13.0 ms, recording start to GPU end p50/p90 15.0/15.6 ms; replay recording 2.9 ms a frame (its CPU 2.8), 259 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 940/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1551, a frame: recording 2.9 ms = draws 1.9 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.3 (encoder drain 0.2, uploads 0.0, queue submit 0.1) + other records 0.6; all queue submits 2.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.2 ms (its submit 0.2, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 3.0 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.6 ms, waited for a core 0.1 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.19 (259), draws 0.36 (259), pipelines 0.30 (141), vertex/index buffers 0.08 (560), dynamic state 0.06 (856), passes 0.48 (110), barriers 0.04 (84), copies/clears 0.07 (26), part submits 0.14 (4); draw path 7.26 us a draw (1 in 16 timed: resolve 0.43, layout 0.16, images+pass+key 2.50, vertex input 0.27, pipeline 0.69, sets 1.85, vertex buffers+dynamic 0.98, draw 0.27; sets: walk 0.64, writes 1.26 (2.4 images 0.43, driver segments 0.00), push 0.36); vertex input kept 4 % (DM_VK_VIN_SKIP), vertex buffers kept 3 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] [longframe] frame 1545 (74.76 s) whole frame 36.3 ms, submit+present 0.1 ms, GPU 17.1 ms (busy; span 17.2 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 19.6; this thread's CPU -1.0, process CPU 49.0; page faults 0 major / 80 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 27.4 (longest 1.4), sleeps 0.0, service waits 87.7; game waited for the replay worker 0.0, replay recording 3.0 (its CPU 3.0), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] audio #0 device callbacks 8000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [longframe] frame 1546 (74.79 s) whole frame 27.9 ms, submit+present 0.0 ms, GPU 16.9 ms (busy; span 16.9 ms, 0.0 waiting for the recording); new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 16.8; this thread's CPU 7.1, process CPU 34.9; page faults 0 major / 15 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 4.2 (longest 1.1), sleeps 0.0, service waits 16.8; game waited for the replay worker 0.0, replay recording 3.1 (its CPU 3.1), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] [vk] fps: 30.0 game frames a second (33.4 ms), 30.0 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1702 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 13.7/14.3 ms, recording start to GPU end p50/p90 15.9/17.1 ms; replay recording 2.8 ms a frame (its CPU 2.7), 280 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1401/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1702, a frame: recording 2.8 ms = draws 4.4 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.2 (encoder drain 0.1, uploads 0.0, queue submit 0.1) + other records -1.9; all queue submits 2.0 a frame: their lock 0.0 ms, the driver 0.1 ms; the lock held by the present 1.1 ms (its submit 0.1, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 2.9 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.4 ms, waited for a core 0.2 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.18 (280), draws 0.36 (280), pipelines 0.32 (154), vertex/index buffers 0.07 (606), dynamic state 0.05 (1046), passes 0.33 (135), barriers 0.05 (97), copies/clears 0.07 (26), part submits 0.08 (4); draw path 15.61 us a draw (1 in 16 timed: resolve 0.41, layout 0.14, images+pass+key 11.20, vertex input 0.26, pipeline 0.64, sets 1.62, vertex buffers+dynamic 1.01, draw 0.23; sets: walk 0.59, writes 1.12 (2.3 images 0.36, driver segments 0.00), push 0.31); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 1800: frame time p50 33.40 / p95 37.49 / max 40.89 ms (300 frames); frame work p50 33.31 / p95 37.42 / max 40.81 ms (300 frames); NVN submit+present p50 0.04 / p95 0.07 / max 2.26 ms (300 frames); GPU p50 13.51 / p95 15.51 / max 17.14 ms (300 frames);
+[dm] [vk] shader parts: 17636 programs of the profile (17636 prepared), 1167 set by the game, 0 of them new to the lists (0 compiled in the background, 0 ms); pipelines linked on the frame path 0 (0.0 ms in all, longest 0.00 ms), misses the cache had no parts for 0; parts fetched from the cache 0, not there 0 (0.0 ms in all, longest 0.00 ms; missing: pre-rasterization 0, fragment shader 0); misses by the lists: program in none 0, listed with another state 0, listed as drawn 0; pipeline states filled on the frame path 0 (0.0 ms in all, longest 0.00 ms)
+[dm] [nvn] pipelines up to frame 1800: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 1800: >16.7ms 300 / 300 frames, p99 39.14 ms
+[dm] [nvn] on-screen up to frame 1800: 300 frames, dropped 0 (discarded 0), p99 33.31 ms; footprint 2142 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 1800: refresh 16.652 ms (60.05 Hz, measured); acquire pacer 33.304 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 300 / 0 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 295 times
+[dm] [nvn] translation up to frame 1800: submit per frame CPU 0.031 ms, 284 draws per frame
+[dm] [nvn] packaged textures: first uploads 240, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 164, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 1800: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.0, mprotect calls 0.0 pages 0.0 ms 0.000; uploads 0.01 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 1800: per frame 283 draws, 66 render passes, 24 clears / copies (13 in a pass), 96 barriers (17 full, 79 scoped), 0 inline uniform updates, 1.0 submissions (2.1 parts); recording 2.84 ms a frame (10.02 us a draw)
+[dm] [vk] command encoder per frame: 2614 calls (0 made directly to keep order), busy 1.63 ms; the replay thread waited 0.12 ms (0.1 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 17.3 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 77.5, 77.5 taken inside it (DM_VK_BAR_KEEP), 46.7 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 92.4 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 36 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 1800: busy 3.1 ms a frame (submissions 3.0), idle 30.2; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 1853 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 14.0/15.8 ms, recording start to GPU end p50/p90 17.2/18.3 ms; replay recording 3.1 ms a frame (its CPU 2.9), 299 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1785/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 1853, a frame: recording 3.1 ms = draws 2.1 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.4 (encoder drain 0.3, uploads 0.0, queue submit 0.1) + other records 0.6; all queue submits 2.5 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.1 ms (its submit 0.1, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 3.1 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.7 ms, waited for a core 0.3 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.22 (299), draws 0.37 (299), pipelines 0.33 (153), vertex/index buffers 0.06 (643), dynamic state 0.06 (1093), passes 0.35 (141), barriers 0.05 (98), copies/clears 0.06 (25), part submits 0.22 (5); draw path 6.96 us a draw (1 in 16 timed: resolve 0.42, layout 0.13, images+pass+key 2.37, vertex input 0.28, pipeline 0.70, sets 1.83, vertex buffers+dynamic 0.89, draw 0.24; sets: walk 0.66, writes 1.28 (2.6 images 0.41, driver segments 0.00), push 0.36); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2004 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 15.7/15.9 ms, recording start to GPU end p50/p90 17.9/18.7 ms; replay recording 3.1 ms a frame (its CPU 2.9), 305 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1056/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2004, a frame: recording 3.1 ms = draws 2.1 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.3 (encoder drain 0.2, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.2 ms (its submit 0.2, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 3.1 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.8 ms, waited for a core 0.1 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.20 (305), draws 0.50 (305), pipelines 0.34 (157), vertex/index buffers 0.08 (655), dynamic state 0.06 (1163), passes 0.38 (150), barriers 0.06 (103), copies/clears 0.07 (25), part submits 0.09 (6); draw path 7.01 us a draw (1 in 16 timed: resolve 0.42, layout 0.15, images+pass+key 2.31, vertex input 0.25, pipeline 0.66, sets 1.87, vertex buffers+dynamic 1.00, draw 0.25; sets: walk 0.64, writes 1.31 (2.6 images 0.40, driver segments 0.03), push 0.36); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 29.9 game frames a second (33.4 ms), 29.9 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] audio #0 device callbacks 10000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 2100: frame time p50 33.36 / p95 37.27 / max 39.11 ms (300 frames); frame work p50 33.29 / p95 37.19 / max 39.03 ms (300 frames); NVN submit+present p50 0.04 / p95 0.06 / max 2.90 ms (300 frames); GPU p50 15.69 / p95 16.02 / max 16.62 ms (300 frames);
+[dm] [nvn] pipelines up to frame 2100: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 2100: >16.7ms 300 / 300 frames, p99 38.70 ms
+[dm] [nvn] on-screen up to frame 2100: 300 frames, dropped 0 (discarded 0), p99 33.32 ms; footprint 2127 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 2100: refresh 16.653 ms (60.05 Hz, measured); acquire pacer 33.305 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 300 / 0 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 293 times
+[dm] [nvn] translation up to frame 2100: submit per frame CPU 0.029 ms, 305 draws per frame
+[dm] [nvn] packaged textures: first uploads 242, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 361, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 2100: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.7, mprotect calls 0.0 pages 1.3 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 2100: per frame 305 draws, 75 render passes, 23 clears / copies (12 in a pass), 104 barriers (17 full, 87 scoped), 0 inline uniform updates, 1.0 submissions (3.0 parts); recording 2.80 ms a frame (9.17 us a draw)
+[dm] [vk] command encoder per frame: 2867 calls (0 made directly to keep order), busy 1.72 ms; the replay thread waited 0.05 ms (0.1 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 18.6 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 94.9, 94.9 taken inside it (DM_VK_BAR_KEEP), 48.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 81.1 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 2100: busy 3.0 ms a frame (submissions 2.9), idle 30.3; the game waited 0.0 ms a frame for the worker
+[dm] [peanuts] companion ticks: 1800 in 30.0 s (0 with the page not shown), 4.92 ms each on average, longest 15.53 ms, 29.5% of one core; the game's threads stopped for writes 0 times since the start (0 given up), longest 0.00 ms; reads a tick: 74 from the cache (258 ranges), 70 through the kernel (70 bytes), 0 refused; kernel-read near 0x7b0fb00000 [rw-p (anonymous, no name)]
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2155 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 15.7/15.9 ms, recording start to GPU end p50/p90 17.8/18.4 ms; replay recording 2.9 ms a frame (its CPU 2.9), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1017/0 1171/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2155, a frame: recording 2.9 ms = draws 2.1 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.2 (encoder drain 0.1, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.2 ms (its submit 0.1, vkQueuePresentKHR 1.0) and the GPU clock floor 0.0; replay thread on a core 3.1 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.7 ms, waited for a core 0.1 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.19 (306), draws 0.31 (306), pipelines 0.33 (158), vertex/index buffers 0.07 (657), dynamic state 0.10 (1163), passes 0.34 (150), barriers 0.05 (103), copies/clears 0.05 (25), part submits 0.19 (6); draw path 7.01 us a draw (1 in 16 timed: resolve 0.41, layout 0.18, images+pass+key 2.24, vertex input 0.26, pipeline 0.64, sets 1.85, vertex buffers+dynamic 1.06, draw 0.25; sets: walk 0.64, writes 1.30 (2.5 images 0.39, driver segments 0.04), push 0.36); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2306 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 15.7/16.0 ms, recording start to GPU end p50/p90 18.0/18.9 ms; replay recording 3.2 ms a frame (its CPU 3.0), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 787/0 1286/1785 998/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2306, a frame: recording 3.2 ms = draws 2.2 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.3 (encoder drain 0.2, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.2 ms (its submit 0.2, vkQueuePresentKHR 0.9) and the GPU clock floor 0.0; replay thread on a core 3.2 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 2.8 ms, waited for a core 0.3 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.20 (306), draws 0.32 (306), pipelines 0.34 (158), vertex/index buffers 0.07 (657), dynamic state 0.07 (1163), passes 0.35 (150), barriers 0.05 (103), copies/clears 0.06 (25), part submits 0.18 (6); draw path 7.30 us a draw (1 in 16 timed: resolve 0.44, layout 0.14, images+pass+key 2.32, vertex input 0.27, pipeline 0.67, sets 1.90, vertex buffers+dynamic 1.18, draw 0.26; sets: walk 0.65, writes 1.34 (2.5 images 0.40, driver segments 0.05), push 0.36); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 2400: frame time p50 33.24 / p95 37.41 / max 42.91 ms (300 frames); frame work p50 33.15 / p95 37.32 / max 42.84 ms (300 frames); NVN submit+present p50 0.04 / p95 0.08 / max 2.02 ms (300 frames); GPU p50 15.73 / p95 16.32 / max 16.57 ms (300 frames);
+[dm] [nvn] pipelines up to frame 2400: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 2400: >16.7ms 300 / 300 frames, p99 40.47 ms
+[dm] [nvn] on-screen up to frame 2400: 298 frames, dropped 0 (discarded 0), p99 33.32 ms; footprint 2129 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 2400: refresh 16.652 ms (60.05 Hz, measured); acquire pacer 33.304 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 298 / 0 / 0 frames, no timing 2, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 294 times
+[dm] [nvn] translation up to frame 2400: submit per frame CPU 0.032 ms, 306 draws per frame
+[dm] [nvn] packaged textures: first uploads 242, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 361, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 2400: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.0, mprotect calls 0.0 pages 0.0 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 2400: per frame 306 draws, 75 render passes, 23 clears / copies (12 in a pass), 104 barriers (17 full, 87 scoped), 0 inline uniform updates, 1.0 submissions (3.0 parts); recording 2.92 ms a frame (9.55 us a draw)
+[dm] [vk] command encoder per frame: 2873 calls (0 made directly to keep order), busy 1.78 ms; the replay thread waited 0.09 ms (0.2 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 18.9 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 96.0, 96.0 taken inside it (DM_VK_BAR_KEEP), 48.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 80.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 2400: busy 3.2 ms a frame (submissions 3.1), idle 30.1; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2457 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 15.9/16.4 ms, recording start to GPU end p50/p90 17.9/18.6 ms; replay recording 2.7 ms a frame (its CPU 2.4), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 787/0 1785/1785 1478/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2457, a frame: recording 2.7 ms = draws 1.8 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.3 (encoder drain 0.2, uploads 0.0, queue submit 0.1) + other records 0.4; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 0.6 ms (its submit 0.1, vkQueuePresentKHR 0.5) and the GPU clock floor 0.0; replay thread on a core 2.6 ms, waited for a core 0.2 ms, 3 blocked / 1 preempted switches; encoder on a core 2.4 ms, waited for a core 0.2 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.20 (306), draws 0.40 (306), pipelines 0.33 (158), vertex/index buffers 0.06 (657), dynamic state 0.06 (1163), passes 0.30 (150), barriers 0.05 (103), copies/clears 0.05 (25), part submits 0.17 (6); draw path 6.02 us a draw (1 in 16 timed: resolve 0.36, layout 0.15, images+pass+key 1.90, vertex input 0.20, pipeline 0.53, sets 1.61, vertex buffers+dynamic 0.96, draw 0.20; sets: walk 0.55, writes 1.13 (2.5 images 0.34, driver segments 0.04), push 0.28); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 30.2 game frames a second (33.1 ms), 30.2 presented
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2608 (5.0 s): interval 2 100 %; 30.0 fps; GPU busy p50/p90 15.6/16.1 ms, recording start to GPU end p50/p90 17.8/18.6 ms; replay recording 3.0 ms a frame (its CPU 2.8), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 30 fps, panel 60.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1785/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2608, a frame: recording 3.0 ms = draws 2.1 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.3 (encoder drain 0.1, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.0 ms (its submit 0.2, vkQueuePresentKHR 0.8) and the GPU clock floor 0.0; replay thread on a core 3.0 ms, waited for a core 0.2 ms, 2 blocked / 0 preempted switches; encoder on a core 2.8 ms, waited for a core 0.1 ms, 1 blocked / 0 preempted switches; encoder calls ms (count): push descriptors 0.20 (306), draws 0.31 (306), pipelines 0.34 (158), vertex/index buffers 0.09 (657), dynamic state 0.07 (1163), passes 0.34 (150), barriers 0.05 (103), copies/clears 0.05 (25), part submits 0.19 (6); draw path 6.98 us a draw (1 in 16 timed: resolve 0.40, layout 0.18, images+pass+key 2.20, vertex input 0.26, pipeline 0.61, sets 1.81, vertex buffers+dynamic 1.14, draw 0.25; sets: walk 0.63, writes 1.28 (2.5 images 0.39, driver segments 0.04), push 0.33); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] audio #0 device callbacks 12000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 2700: frame time p50 33.31 / p95 37.03 / max 40.92 ms (300 frames); frame work p50 33.22 / p95 36.92 / max 40.86 ms (300 frames); NVN submit+present p50 0.04 / p95 0.09 / max 3.23 ms (300 frames); GPU p50 15.77 / p95 16.32 / max 17.00 ms (300 frames);
+[dm] [nvn] pipelines up to frame 2700: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 2700: >16.7ms 300 / 300 frames, p99 39.06 ms
+[dm] [nvn] on-screen up to frame 2700: 300 frames, dropped 0 (discarded 0), p99 33.32 ms; footprint 2137 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 2700: refresh 16.652 ms (60.05 Hz, measured); acquire pacer 33.305 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 1 / 298 / 1 / 0 frames, no timing 0, discarded 0; desired present times on the grid: 300 of 300 presents, 0 started over late; companion loaded, its page asked for 294 times
+[dm] [nvn] translation up to frame 2700: submit per frame CPU 0.032 ms, 306 draws per frame
+[dm] [nvn] packaged textures: first uploads 242, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 361, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 2700: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.0, mprotect calls 0.0 pages 0.0 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 2700: per frame 306 draws, 75 render passes, 23 clears / copies (12 in a pass), 104 barriers (17 full, 87 scoped), 0 inline uniform updates, 1.0 submissions (3.0 parts); recording 2.95 ms a frame (9.64 us a draw)
+[dm] [vk] command encoder per frame: 2875 calls (0 made directly to keep order), busy 1.76 ms; the replay thread waited 0.09 ms (0.2 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 19.2 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 96.0, 96.0 taken inside it (DM_VK_BAR_KEEP), 48.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 80.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 2700: busy 3.2 ms a frame (submissions 3.1), idle 30.1; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] frame generation: on, x2, target 90 fps, flow 25%
+[dm] [vk] frame generation: ZeroFG on Vulkan 1.3, subgroups 128 (64..128), operations 0x6ff, float16 1
+[dm] [vk] frame generation: zerofg (DM_FG_BACKEND=zerofg)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] frame generation: ZeroFG for 1920x1080 made in 408.0 ms
+[dm] [vk] window frame rate 90 fps
+[dm] [longframe] frame 2720 (114.26 s) whole frame 403.3 ms, submit+present 0.0 ms, GPU 15.9 ms (busy; span 16.7 ms, 0.8 waiting for the recording); busiest threads over 565 ms: 'vk-present' 427, 'peanuts-tick' 135, 'RenderThread' 82; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms; draws with a hybrid pipeline 0; waits: GPU fences 0.0, acquire 392.6; this thread's CPU -1.0, process CPU 666.7; page faults 0 major / 3724 minor; files: read 0.0 MB 0.0 ms, opens 0.0 ms; write faults 0; guest waits 422.9 (longest 393.7: condvar, ended by 0x1001 'main thread'), sleeps 0.0, service waits 0.0; game waited for the replay worker 0.0, replay recording 2.7 (its CPU 2.6), replay waited for the encoder 0.0, cache save 0.0, waited for prewarm 0.0; pool placement 0.0 ms (0 pools, 0.0 MB), give-back 0.0 ms, the pool table's lock waited for: replay 0.0, others 0.0; new images 0, 0.0 ms with their first content; kept-result pipelines waited for 0.0 ms, pipeline states filled 0.0 ms, skipped draws 0
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] display refresh 120.00 Hz
+[dm] [vk] pace up to frame 2748 (5.0 s): interval 2 100 %; 27.9 fps; GPU busy p50/p90 15.9/16.3 ms, recording start to GPU end p50/p90 18.2/20.5 ms; replay recording 3.5 ms a frame (its CPU 3.0), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 90 fps, panel 120.00 Hz; thermal 0, headroom nan; CPU MHz 1228/0 1785/1785 595/1843; GPU MHz 680/680
+[dm] [vk] pace cost up to frame 2748, a frame: recording 3.5 ms = draws 2.3 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.5 (encoder drain 0.4, uploads 0.0, queue submit 0.1) + other records 0.7; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 1.0 ms (its submit 0.1, vkQueuePresentKHR 0.8) and the GPU clock floor 0.0; replay thread on a core 3.2 ms, waited for a core 0.3 ms, 2 blocked / 1 preempted switches; encoder on a core 3.0 ms, waited for a core 0.3 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.22 (306), draws 0.34 (306), pipelines 0.35 (158), vertex/index buffers 0.07 (657), dynamic state 0.07 (1163), passes 0.35 (150), barriers 0.06 (103), copies/clears 0.07 (25), part submits 0.18 (6); draw path 7.41 us a draw (1 in 16 timed: resolve 0.44, layout 0.15, images+pass+key 2.29, vertex input 0.24, pipeline 0.71, sets 2.04, vertex buffers+dynamic 1.16, draw 0.27; sets: walk 0.63, writes 1.34 (2.5 images 0.42, driver segments 0.04), push 0.51); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] frame generation: first 1 generated frame(s), game frame interval 33.4 ms
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] frame generation: on, x2, target 60 fps, flow 25%
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[nxlaunch] on-screen controls hidden: a controller was used
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 2897 (5.0 s): interval 2 100 %; 29.8 fps; GPU busy p50/p90 15.2/15.9 ms, recording start to GPU end p50/p90 17.6/23.2 ms; replay recording 3.7 ms a frame (its CPU 2.8), 306 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 90 fps, panel 120.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1785/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 2897, a frame: recording 3.7 ms = draws 2.4 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.9 (encoder drain 0.8, uploads 0.0, queue submit 0.1) + other records 0.3; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 2.8 ms (its submit 0.1, vkQueuePresentKHR 2.7) and the GPU clock floor 0.0; replay thread on a core 2.9 ms, waited for a core 0.1 ms, 2 blocked / 1 preempted switches; encoder on a core 3.2 ms, waited for a core 0.2 ms, 2 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.23 (306), draws 0.39 (306), pipelines 0.44 (158), vertex/index buffers 0.08 (657), dynamic state 0.09 (1163), passes 0.43 (150), barriers 0.10 (103), copies/clears 0.07 (25), part submits 0.21 (6); draw path 7.71 us a draw (1 in 16 timed: resolve 0.40, layout 0.15, images+pass+key 2.22, vertex input 0.22, pipeline 0.59, sets 2.47, vertex buffers+dynamic 1.29, draw 0.26; sets: walk 0.59, writes 1.94 (2.5 images 0.71, driver segments 0.04), push 0.35); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 29.8 game frames a second (33.6 ms), 60.5 presented (frame generation on)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [peanuts] companion ticks: 1800 in 30.0 s (0 with the page not shown), 4.56 ms each on average, longest 16.57 ms, 27.4% of one core; the game's threads stopped for writes 0 times since the start (0 given up), longest 0.00 ms; reads a tick: 74 from the cache (258 ranges), 70 through the kernel (70 bytes), 0 refused; kernel-read near 0x7b0fb00000 [rw-p (anonymous, no name)]
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 3000: frame time p50 33.59 / p95 35.89 / max 403.31 ms (300 frames); frame work p50 33.52 / p95 35.83 / max 403.25 ms (300 frames); NVN submit+present p50 0.03 / p95 0.07 / max 0.24 ms (300 frames); GPU p50 15.59 / p95 16.29 / max 17.67 ms (300 frames);
+[dm] [nvn] pipelines up to frame 3000: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 3000: >16.7ms 300 / 300 frames, p99 37.88 ms
+[dm] [nvn] on-screen up to frame 3000: 298 frames, dropped 3 (discarded 0), p99 50.46 ms; footprint 2149 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 3000: refresh 8.407 ms (118.94 Hz, measured); acquire pacer 33.630 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 5 / 36 / 257 frames, no timing 2, discarded 0; desired present times on the grid: 19 of 300 presents, 0 started over late; companion loaded, its page asked for 307 times
+[dm] [nvn] translation up to frame 3000: submit per frame CPU 0.027 ms, 305 draws per frame
+[dm] [nvn] packaged textures: first uploads 245, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 459, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 3000: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.3, mprotect calls 0.0 pages 0.7 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 3000: per frame 305 draws, 75 render passes, 23 clears / copies (12 in a pass), 108 barriers (21 full, 87 scoped), 0 inline uniform updates, 1.0 submissions (3.0 parts); recording 3.51 ms a frame (11.49 us a draw)
+[dm] [vk] command encoder per frame: 2874 calls (0 made directly to keep order), busy 2.31 ms; the replay thread waited 0.68 ms (0.2 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 21.3 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 96.0, 96.0 taken inside it (DM_VK_BAR_KEEP), 48.3 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 80.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 3000: busy 3.7 ms a frame (submissions 3.6), idle 31.0; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] window frame rate 60 fps
+[dm] [vk] pace up to frame 3046 (5.0 s): interval 2 100 %; 29.7 fps; GPU busy p50/p90 15.9/16.2 ms, recording start to GPU end p50/p90 17.8/19.0 ms; replay recording 3.5 ms a frame (its CPU 2.6), 303 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 60 fps, panel 120.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1651/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 3046, a frame: recording 3.5 ms = draws 1.9 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.9 (encoder drain 0.8, uploads 0.0, queue submit 0.1) + other records 0.6; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 5.0 ms (its submit 0.1, vkQueuePresentKHR 4.9) and the GPU clock floor 0.0; replay thread on a core 2.8 ms, waited for a core 0.2 ms, 2 blocked / 1 preempted switches; encoder on a core 3.1 ms, waited for a core 0.2 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.23 (303), draws 0.54 (303), pipelines 0.46 (153), vertex/index buffers 0.09 (646), dynamic state 0.07 (1181), passes 0.59 (152), barriers 0.07 (104), copies/clears 0.09 (25), part submits 0.18 (6); draw path 6.31 us a draw (1 in 16 timed: resolve 0.42, layout 0.13, images+pass+key 2.09, vertex input 0.20, pipeline 0.61, sets 1.70, vertex buffers+dynamic 0.86, draw 0.21; sets: walk 0.60, writes 1.23 (2.6 images 0.40, driver segments 0.02), push 0.29); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] memory maps: 5166 of 65530 (vm.max_map_count, 7 %): placed memory 243 in 238 segments (1 split, 5 pieces more than one each), guest block anonymous 271, outside the guest block 4652 (1582 of them kgsl); dirty tracking by pages of 4 KiB; read in 8.6 ms (DM_VK_MAPS); the driver's CPU maps kept after vkUnmapMemory 0 of 267
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] audio #0 device callbacks 14000: 6–954 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 3195 (5.0 s): interval 2 100 %; 29.7 fps; GPU busy p50/p90 15.9/16.2 ms, recording start to GPU end p50/p90 17.9/19.2 ms; replay recording 3.4 ms a frame (its CPU 2.7), 303 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 60 fps, panel 120.00 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1785/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 3195, a frame: recording 3.4 ms = draws 2.0 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.8 (encoder drain 0.7, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 5.4 ms (its submit 0.1, vkQueuePresentKHR 5.3) and the GPU clock floor 0.0; replay thread on a core 2.8 ms, waited for a core 0.1 ms, 2 blocked / 0 preempted switches; encoder on a core 3.1 ms, waited for a core 0.1 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.23 (303), draws 0.53 (303), pipelines 0.42 (153), vertex/index buffers 0.10 (647), dynamic state 0.07 (1181), passes 0.72 (152), barriers 0.07 (104), copies/clears 0.09 (25), part submits 0.21 (6); draw path 6.65 us a draw (1 in 16 timed: resolve 0.41, layout 0.13, images+pass+key 2.14, vertex input 0.28, pipeline 0.69, sets 1.79, vertex buffers+dynamic 0.86, draw 0.24; sets: walk 0.58, writes 1.33 (2.6 images 0.46, driver segments 0.02), push 0.29); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] input: phone gyroscope: 221 samples a second, the longest gap 5.0 ms; a sample arrives 1.9 ms after it was measured on average, 14.0 ms at most
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [nvn] timing up to frame 3300: frame time p50 33.66 / p95 35.45 / max 37.51 ms (300 frames); frame work p50 33.59 / p95 35.38 / max 37.43 ms (300 frames); NVN submit+present p50 0.03 / p95 0.06 / max 0.16 ms (300 frames); GPU p50 15.97 / p95 16.70 / max 17.13 ms (300 frames);
+[dm] [nvn] pipelines up to frame 3300: 2578 graphics + 72 compute pipelines (0 failed, 0 compute (program, layout) pairs not made for shared memory, 0 on the frame path), 139 set layouts, 106 ms creating; libraries 0 vertex input / 0 pre-rasterization / 0 fragment shader / 0 fragment output / 0 combined, 0 ms; 0 linked (0.0 ms), 0 optimized in the background, 0 waiting; cache-only tries 0 hit / 0 missed (0 ms in the misses)
+[dm] [nvn] frame interval up to frame 3300: >16.7ms 300 / 300 frames, p99 37.03 ms
+[dm] [nvn] on-screen up to frame 3300: 300 frames, dropped 1 (discarded 0), p99 42.05 ms; footprint 2165 MiB; brightness -1.00; thermal -1
+[dm] [vk] panel up to frame 3300: refresh 8.408 ms (118.93 Hz, measured); acquire pacer 33.632 ms a frame (panel); on-screen for 1 / 2 / 3 / 4+ refreshes: 0 / 0 / 19 / 281 frames, no timing 0, discarded 0; desired present times on the grid: 0 of 300 presents, 0 started over late; companion loaded, its page asked for 300 times
+[dm] [nvn] translation up to frame 3300: submit per frame CPU 0.026 ms, 303 draws per frame
+[dm] [nvn] packaged textures: first uploads 245, re-uploads on pool content change 0, writes beside a texture only (not re-uploaded) 0; write-protection faults 557, pages unprotected before host writes 0; missed 0 (cumulative); CPU-written textures alive 1; mprotect failures 0 (last errno 0)
+[dm] [vk] texture follow up to frame 3300: mode 1 (profile keys flush 0 dirty 0, in force 0 / 0); per frame: first uses tracked 0.00 by a key, 0.00 by the rule (0.00 empty), declined over GPU content 0.00; flushes marked 0.00 (registered 1; rule: before first use 0.00, after 0.00, declined 0.00); rule re-uploads 0.00, declined after a GPU write 0.00; write faults 0.3, mprotect calls 0.0 pages 0.7 ms 0.000; uploads 0.00 MB; tracked images 1 (0 by the rule), GPU-written ranges 121
+[dm] [vk] replay up to frame 3300: per frame 303 draws, 76 render passes, 23 clears / copies (12 in a pass), 109 barriers (21 full, 88 scoped), 0 inline uniform updates, 1.0 submissions (3.0 parts); recording 3.36 ms a frame (11.07 us a draw)
+[dm] [vk] command encoder per frame: 2875 calls (0 made directly to keep order), busy 2.33 ms; the replay thread waited 0.68 ms (0.2 times)
+[dm] [vk] GPU clock floor (auto): frames at 0/25/50/75/100 %: 100/0/0/0/0 %; recording start to GPU end p90 19.5 ms on average
+[dm] [vk] game barriers inside a draw pass per frame: 96.0, 96.0 taken inside it (DM_VK_BAR_KEEP), 49.0 of those ended it later at a draw sampling its targets or writing memory
+[dm] [vk] game barriers outside a draw pass per frame: 0.0 full, 0.0 compute-to-compute, 80.0 merged; barriers before other work after them 0.0 pending, 0.0 owed, 0.0 for indirect reads (DM_VK_BAR_NARROW)
+[dm] [vk] descriptors: driver segments 0 % the same bytes as the draw before (bound again: DM_VK_DRV_MEMO); push descriptor sets 0 % skipped as the same; partial pushes (DM_VK_PUSH_DELTA) wrote 37 % of their descriptors
+[dm] [vk] texel buffers per frame: 0.0 views made in place (table started again 0.00 times), 0.0 copies of the CPU's bytes (0.00 MB), 0.0 bindings of a copy made earlier in the submission
+[dm] [vk] replay worker up to present 3300: busy 3.6 ms a frame (submissions 3.5), idle 30.0; the game waited 0.0 ms a frame for the worker
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] pace up to frame 3344 (5.0 s): interval 2 100 %; 29.7 fps; GPU busy p50/p90 16.4/16.7 ms, recording start to GPU end p50/p90 18.3/19.5 ms; replay recording 3.4 ms a frame (its CPU 2.7), 304 draws; GPU clock floor KGSL 0 % (0); ADPF present period against 33.3 ms; window 60 fps, panel 118.94 Hz; thermal 0, headroom nan; CPU MHz 1459/0 1785/1785 595/1843; GPU MHz 550/680
+[dm] [vk] pace cost up to frame 3344, a frame: recording 3.4 ms = draws 2.0 + texture prepare 0.0 + submission start 0.1 (waiting for a command buffer slot's GPU work 0.0, segment joins 0.0 (queue idle 0.0), the rest 0.1) + commit 0.8 (encoder drain 0.7, uploads 0.0, queue submit 0.1) + other records 0.5; all queue submits 3.0 a frame: their lock 0.0 ms, the driver 0.2 ms; the lock held by the present 5.4 ms (its submit 0.1, vkQueuePresentKHR 5.3) and the GPU clock floor 0.0; replay thread on a core 2.8 ms, waited for a core 0.1 ms, 2 blocked / 1 preempted switches; encoder on a core 3.1 ms, waited for a core 0.1 ms, 1 blocked / 1 preempted switches; encoder calls ms (count): push descriptors 0.25 (304), draws 0.53 (304), pipelines 0.41 (154), vertex/index buffers 0.08 (649), dynamic state 0.07 (1181), passes 0.52 (152), barriers 0.07 (104), copies/clears 0.09 (25), part submits 0.19 (6); draw path 6.66 us a draw (1 in 16 timed: resolve 0.42, layout 0.17, images+pass+key 2.15, vertex input 0.22, pipeline 0.72, sets 1.81, vertex buffers+dynamic 0.86, draw 0.23; sets: walk 0.63, writes 1.26 (2.4 images 0.44, driver segments 0.00), push 0.27); vertex input kept 2 % (DM_VK_VIN_SKIP), vertex buffers kept 2 %, driver segments 0 % by their inputs (DM_VK_DRV_STAMP) of 0 % bound again
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] [vk] fps: 29.7 game frames a second (33.7 ms), 60.4 presented (frame generation on)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
+[dm] time::LoadTimeZoneRule GMT (host time zone used instead)
